@@ -1,0 +1,1158 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Manual de identidade visual de Lucineide Oliveira — Psicóloga Comportamental, CRP 03/36692. Logo, cores, tipografia, elementos, aplicações e downloads em SVG e PNG. Identidade criada por VICCS Design — Paulo Vinicios, designer gráfico.">
+<title>Identidade Visual — Lucineide Oliveira</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 240'%3E%3Crect width='240' height='240' rx='52' fill='%231E354D'/%3E%3Cg transform='translate(28 30) scale(0.77)' fill='none' stroke-linecap='round'%3E%3Cpath d='M183 95 A80 80 0 1 1 122 43' stroke='%23FAF6EF' stroke-width='15'/%3E%3Cpath d='M108 122 m-40 0 a40 40 0 1 1 40 40 a28 28 0 1 0 -28 -28 a16 16 0 1 1 16 16' stroke='%23C69C6D' stroke-width='11'/%3E%3Cpath d='M170 80 C150 66 146 34 170 8 C194 34 190 66 170 80Z' fill='%236B8E78' stroke='none' transform='rotate(38 170 80)'/%3E%3Ccircle cx='108' cy='122' r='10' fill='%23E28E7B' stroke='none'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Mulish:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:light dark;
+  --azul:#1E354D; --azul-2:#16293C; --verde:#6B8E78; --verde-esc:#4F6B5A;
+  --ocre:#C69C6D; --coral:#E28E7B; --lavanda:#B8A9C9; --off:#FAF6EF;
+  --bg:#FAF6EF; --surface:#FFFDF8; --surface-2:#F3EDE1; --ink:#1E354D;
+  --muted:#5C6D7C; --line:#E3D9C6; --well:#FAF6EF; --chip:#EFE7D8;
+  --shadow:0 18px 45px rgba(30,53,77,.10);
+  --radius:22px;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#0E2136; --surface:#162F47; --surface-2:#1B3752; --ink:#F4EEE3;
+    --muted:#BCC9D4; --line:#2B455F; --chip:#213C57;
+    --shadow:0 18px 45px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Mulish",system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-size:16.5px;line-height:1.62;
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+}
+h1,h2,h3,.serif{font-family:"Lora",Georgia,serif;font-weight:500;line-height:1.18;margin:0}
+p{margin:0}
+a{color:inherit}
+button{font:inherit;cursor:pointer;min-height:40px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+section{padding:74px 0 10px;scroll-margin-top:84px}
+.sec-head{max-width:760px;margin-bottom:34px}
+.sec-num{font-size:.82rem;font-weight:800;letter-spacing:.22em;color:var(--verde-esc);text-transform:uppercase}
+@media (prefers-color-scheme:dark){.sec-num{color:#9DBFA9}}
+.sec-head h2{font-size:clamp(1.9rem,4.4vw,2.7rem);margin:8px 0 12px}
+.sec-head p{color:var(--muted);font-size:1.05rem}
+.grid{display:grid;gap:20px}
+.grid>*{min-width:0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:var(--shadow)}
+.card h3{font-size:1.28rem;margin-bottom:8px}
+.card p{color:var(--muted)}
+.small{font-size:.92rem;color:var(--muted)}
+.chip{display:inline-flex;align-items:center;gap:7px;background:var(--chip);border:1px solid var(--line);
+  border-radius:999px;padding:6px 14px;font-size:.88rem;font-weight:700}
+.dot{width:9px;height:9px;border-radius:50%;flex:none}
+
+/* nav */
+nav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);
+  backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav-in{display:flex;align-items:center;gap:18px;min-height:62px}
+.nav-brand{display:flex;align-items:center;gap:11px;font-family:"Lora",serif;font-size:1.06rem;text-decoration:none;white-space:nowrap}
+.nav-brand .mark{width:36px;height:36px;flex:none}
+.nav-links{display:flex;gap:4px;margin-left:auto;overflow-x:auto;scrollbar-width:none;padding:6px 0}
+.nav-links::-webkit-scrollbar{display:none}
+.nav-links a{text-decoration:none;font-weight:700;font-size:.92rem;padding:9px 13px;border-radius:999px;white-space:nowrap;color:var(--muted)}
+.nav-links a:hover{background:var(--chip);color:var(--ink)}
+
+/* hero */
+.hero{padding:56px 0 8px;position:relative;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:44px;align-items:center}
+.hero h1{font-size:clamp(2.5rem,6vw,4.1rem);margin:14px 0 16px}
+.hero h1 em{color:var(--verde-esc)}
+@media (prefers-color-scheme:dark){.hero h1 em{color:#9DBFA9}}
+.hero .lede{font-size:1.14rem;color:var(--muted);max-width:34rem}
+.hero-chips{display:flex;flex-wrap:wrap;gap:9px;margin:24px 0 28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:999px;
+  padding:12px 24px;font-weight:800;font-size:.97rem;text-decoration:none;border:1.5px solid transparent;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn-azul{background:var(--azul);color:var(--off)}
+.btn-azul:hover{background:var(--azul-2)}
+.btn-ghost{background:transparent;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{background:var(--chip)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+.stage{background:var(--well);border:1px solid var(--line);border-radius:30px;box-shadow:var(--shadow);
+  padding:34px 30px 26px;position:relative;overflow:hidden}
+.stage::before{content:"";position:absolute;inset:auto -70px -110px auto;width:280px;height:280px;border-radius:50%;
+  border:1.5px solid #E7DCC4;box-shadow:0 0 0 34px rgba(198,156,109,.07),0 0 0 72px rgba(107,142,120,.06)}
+.stage .asset{position:relative;max-width:430px;margin:0 auto}
+.stage-cap{position:relative;text-align:center;color:#5C6D7C;font-size:.9rem;margin-top:16px}
+.asset svg{display:block;width:100%;height:auto}
+.proportion{display:flex;height:16px;border-radius:999px;overflow:hidden;margin:44px 0 10px;border:1px solid var(--line)}
+.proportion span{display:block;height:100%}
+.prop-legend{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:.88rem;color:var(--muted);font-weight:700}
+
+/* conceito */
+.act-grid{grid-template-columns:repeat(3,1fr)}
+.act-card .glyph{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;margin-bottom:16px;background:var(--surface-2)}
+.act-card .glyph svg{width:34px;height:34px}
+.act-card h3{font-size:1.16rem}
+.act-card .maps{margin-top:12px;font-size:.9rem;font-weight:800;color:var(--verde-esc)}
+@media (prefers-color-scheme:dark){.act-card .maps{color:#9DBFA9}}
+.journey{background:var(--azul);color:var(--off);border-radius:28px;padding:38px;box-shadow:var(--shadow)}
+.journey h3{font-size:1.6rem;margin-bottom:8px}
+.journey p{color:#CBD8E2;max-width:44rem}
+.journey .asset{margin:26px auto 6px;max-width:820px}
+.journey-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:20px}
+.journey-steps div{border-top:1px solid rgba(250,246,239,.25);padding-top:14px}
+.journey-steps strong{display:block;font-family:"Lora",serif;font-weight:500;font-size:1.08rem;margin-bottom:4px}
+.journey-steps span{color:#CBD8E2;font-size:.94rem}
+.two-col{grid-template-columns:1fr 1fr}
+ul.clean{margin:14px 0 0;padding:0;list-style:none;display:grid;gap:10px;color:var(--muted)}
+ul.clean li{padding-left:26px;position:relative}
+ul.clean li::before{content:"";position:absolute;left:2px;top:.52em;width:9px;height:9px;border-radius:50%;background:var(--verde)}
+ul.clean li.coral::before{background:var(--coral)}
+ul.clean li.ocre::before{background:var(--ocre)}
+.callout{border:1.5px dashed color-mix(in srgb,var(--lavanda) 75%,var(--ink));background:color-mix(in srgb,var(--lavanda) 13%,var(--surface));
+  border-radius:var(--radius);padding:26px}
+.callout h3{font-size:1.25rem;margin-bottom:8px}
+.callout p{color:var(--muted)}
+
+/* logo */
+.toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-bottom:22px}
+.toolbar .lbl{font-weight:800;font-size:.92rem;color:var(--muted)}
+.seg{display:inline-flex;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:4px;gap:2px}
+.seg button{border:0;background:transparent;border-radius:999px;padding:7px 16px;font-weight:800;font-size:.9rem;color:var(--muted);min-height:36px}
+.seg button[aria-pressed="true"]{background:var(--azul);color:var(--off)}
+.logo-grid{grid-template-columns:repeat(2,1fr)}
+.logo-card{padding:0;overflow:hidden;display:flex;flex-direction:column}
+.well{background:var(--well);padding:36px 30px;display:grid;place-items:center;min-height:280px;flex:1}
+.well.azul{background:var(--azul)}
+.well.branco{background:#FFFFFF}
+.well.xadrez{background:repeating-conic-gradient(#EFE9DA 0% 25%,#FBF8F1 0% 50%) 0 0/26px 26px}
+.well .asset{width:100%}
+.well .asset.narrow{max-width:330px}
+.well .asset.mid{max-width:430px}
+.well .asset.wide{max-width:520px}
+.well .asset.icon{max-width:190px}
+.logo-meta{padding:20px 24px 24px;border-top:1px solid var(--line)}
+.logo-meta h3{font-size:1.14rem;margin-bottom:4px}
+.logo-meta p{color:var(--muted);font-size:.94rem;margin-bottom:16px}
+.dl-row{display:flex;flex-wrap:wrap;gap:10px}
+.dl{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:9px 18px;font-weight:800;font-size:.9rem;
+  border:1.5px solid var(--azul);background:transparent;color:var(--ink);transition:background .15s,color .15s}
+.dl:hover{background:var(--azul);color:var(--off)}
+.dl.solid{background:var(--azul);color:var(--off)}
+.dl.solid:hover{background:var(--azul-2)}
+.dl svg{width:15px;height:15px;flex:none}
+
+/* construção */
+.build-grid{grid-template-columns:repeat(3,1fr)}
+.blueprint{background:var(--well);border:1px solid var(--line);border-radius:18px;padding:22px;position:relative;
+  background-image:linear-gradient(#E9DFC9 1px,transparent 1px),linear-gradient(90deg,#E9DFC9 1px,transparent 1px);
+  background-size:26px 26px}
+.blueprint .asset{max-width:250px;margin:0 auto}
+.respiro{background:var(--well);border:1.5px dashed var(--ocre);border-radius:18px;padding:34px;position:relative}
+.respiro .asset{max-width:300px;margin:0 auto}
+.respiro .x{position:absolute;font-family:"Lora",serif;font-style:italic;color:#A87F4F;font-size:1.05rem}
+.sizes{display:flex;align-items:flex-end;gap:26px;flex-wrap:wrap;background:var(--well);border:1px solid var(--line);border-radius:18px;padding:26px}
+.sizes figure{margin:0;text-align:center;color:#5C6D7C;font-size:.82rem;font-weight:700}
+.sizes svg{display:block;width:100%;height:auto}
+svg{max-width:100%}
+.sizes figcaption{margin-top:8px}
+
+/* cores */
+.color-grid{grid-template-columns:repeat(3,1fr)}
+.swatch{padding:0;overflow:hidden;text-align:left;width:100%}
+.swatch .fill{height:132px;position:relative}
+.swatch .fill .pct{position:absolute;right:16px;bottom:12px;font-weight:800;font-size:.9rem;background:rgba(250,246,239,.9);color:var(--azul);border-radius:999px;padding:3px 12px}
+.swatch .body{padding:20px 22px 22px}
+.swatch h3{font-size:1.2rem}
+.swatch .role{color:var(--muted);font-size:.93rem;margin:3px 0 14px}
+.codes{display:grid;gap:5px;font-size:.92rem}
+.codes div{display:flex;justify-content:space-between;gap:12px;border-top:1px dashed var(--line);padding-top:5px}
+.codes dt{color:var(--muted);font-weight:700}
+.codes dd{margin:0;font-weight:800;font-variant-numeric:tabular-nums}
+.copy-hint{margin-top:13px;font-size:.85rem;font-weight:800;color:var(--verde-esc)}
+@media (prefers-color-scheme:dark){.copy-hint{color:#9DBFA9}}
+.combo-row{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:20px}
+.combo{border-radius:18px;padding:24px 20px;min-height:128px;display:flex;flex-direction:column;justify-content:flex-end;gap:3px;border:1px solid var(--line)}
+.combo strong{font-family:"Lora",serif;font-weight:500;font-size:1.14rem}
+.combo span{font-size:.87rem;opacity:.85;font-weight:700}
+
+/* tipografia */
+.type-spec .big{font-family:"Lora",serif;font-size:clamp(2.6rem,6vw,4rem);line-height:1.08;margin:14px 0}
+.type-spec .glyphs{font-size:1.12rem;color:var(--muted);word-break:break-word}
+.type-spec .sans-big{font-family:"Mulish",sans-serif;font-weight:800;letter-spacing:-.01em}
+.hier{display:grid;gap:0}
+.hier div{padding:16px 0;border-bottom:1px dashed var(--line);display:grid;grid-template-columns:150px 1fr;gap:18px;align-items:baseline}
+.hier div:last-child{border-bottom:0}
+.hier .tag{font-size:.85rem;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+.h-title{font-family:"Lora",serif;font-size:2rem}
+.h-sub{font-family:"Lora",serif;font-style:italic;font-size:1.3rem;color:var(--verde-esc)}
+@media (prefers-color-scheme:dark){.h-sub{color:#9DBFA9}}
+.h-body{color:var(--muted)}
+.h-caption{font-size:.86rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+
+/* elementos */
+.el-grid{grid-template-columns:repeat(3,1fr)}
+.el-grid .well{min-height:220px;padding:28px 24px}
+.el-grid .asset.narrow{max-width:210px}
+
+/* aplicações */
+.app-grid{grid-template-columns:repeat(2,1fr)}
+.phone{background:#111;border-radius:38px;padding:12px;max-width:340px;width:100%;margin:0 auto;box-shadow:var(--shadow)}
+.phone-screen{background:#FFFDF8;color:var(--azul);border-radius:28px;overflow:hidden;padding:22px 20px 26px;min-height:480px}
+.ig-top{display:flex;align-items:center;gap:14px}
+.ig-avatar{width:72px;height:72px;border-radius:50%;background:var(--azul);padding:12px;flex:none;
+  outline:3px solid var(--ocre);outline-offset:3px}
+.ig-stats{display:flex;gap:14px;text-align:center;font-size:.8rem;color:#5C6D7C;min-width:0}
+.ig-stats strong{display:block;color:var(--azul);font-size:1rem}
+.ig-user{font-weight:800;font-size:1.02rem;margin-top:16px}
+.ig-bio{font-size:.93rem;color:#3D5266;line-height:1.5;margin-top:3px}
+.ig-btns{display:flex;gap:9px;margin-top:16px}
+.ig-btns span{flex:1;text-align:center;border-radius:11px;padding:9px;font-weight:800;font-size:.9rem;background:#EFE7D8;color:var(--azul)}
+.ig-btns span:first-child{background:var(--azul);color:var(--off)}
+.ig-high{display:flex;gap:16px;margin-top:22px}
+.ig-high figure{margin:0;text-align:center;font-size:.76rem;font-weight:700;color:#5C6D7C}
+.ig-high .ring{width:56px;height:56px;border-radius:50%;border:2px solid #E3D9C6;display:grid;place-items:center;background:var(--well);margin-bottom:5px}
+.ig-high .ring svg{width:30px;height:30px}
+.posts{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.post{aspect-ratio:1;border-radius:18px;padding:22px;display:flex;flex-direction:column;box-shadow:var(--shadow);overflow:hidden;position:relative}
+.post .p-mark{width:44px;height:44px;margin-bottom:auto}
+.post h4{font-family:"Lora",serif;font-weight:500;font-size:1.22rem;line-height:1.32;margin:0 0 10px}
+.post p{font-size:.88rem;line-height:1.5}
+.post .p-foot{margin-top:14px;font-size:.78rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;opacity:.8}
+.post.azul{background:var(--azul);color:var(--off)}
+.post.azul p{color:#CBD8E2}
+.post.claro{background:var(--well);color:var(--azul);border:1px solid var(--line)}
+.post.claro p{color:#5C6D7C}
+.post.verde{background:var(--verde);color:#F7F3E8}
+.post.verde p{color:#E6EEE4}
+.bcard{aspect-ratio:85/55;border-radius:16px;padding:26px 30px;box-shadow:var(--shadow);position:relative;overflow:hidden;display:flex;flex-direction:column}
+.bcard.front{background:var(--azul);color:var(--off);align-items:center;justify-content:center;text-align:center}
+.bcard.front .asset{width:230px}
+.bcard.back{background:var(--well);color:var(--azul);border:1px solid var(--line)}
+.bcard.back .asset{width:190px;margin-bottom:auto}
+.bcard.back .data{font-size:.94rem;line-height:1.65;color:#3D5266}
+.bcard.back .data strong{color:var(--azul)}
+.placa{background:linear-gradient(150deg,#24425F,var(--azul) 55%,var(--azul-2));color:var(--off);border-radius:20px;
+  padding:44px 34px;text-align:center;box-shadow:var(--shadow)}
+.placa .asset{width:300px;max-width:85%;margin:0 auto}
+.placa .addr{margin-top:20px;color:#CBD8E2;font-size:.94rem}
+.sheet{background:#FFFDF8;color:var(--azul);border:1px solid var(--line);border-radius:14px;padding:30px 34px;box-shadow:var(--shadow);min-height:420px;display:flex;flex-direction:column}
+.sheet .asset{width:270px}
+.sheet .rule{height:2px;background:linear-gradient(90deg,var(--verde),var(--ocre),transparent);margin:20px 0 26px;border-radius:2px}
+.sheet .lines{display:grid;gap:15px}
+.sheet .lines i{display:block;height:9px;border-radius:5px;background:#EAE1CE}
+.sheet .foot{margin-top:auto;padding-top:24px;border-top:1px solid #E3D9C6;font-size:.86rem;color:#5C6D7C;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.sig{display:flex;gap:18px;align-items:center;background:var(--well);border:1px solid var(--line);border-radius:18px;padding:24px;color:var(--azul)}
+.sig .asset{width:84px;flex:none}
+.sig .vline{width:2px;align-self:stretch;background:linear-gradient(var(--verde),var(--ocre));border-radius:2px}
+.sig strong{font-family:"Lora",serif;font-weight:600;font-size:1.14rem}
+.sig p{color:#5C6D7C;font-size:.92rem;line-height:1.55}
+
+/* usos incorretos */
+.dont-grid{grid-template-columns:repeat(3,1fr)}
+.dont .well{min-height:190px;padding:26px}
+.dont .asset{max-width:170px}
+.dont .x-badge{position:absolute;top:14px;right:14px;width:30px;height:30px;border-radius:50%;background:#C4553B;color:#fff;
+  display:grid;place-items:center;font-weight:800;font-size:1rem;z-index:2}
+.dont .well{position:relative}
+.fx-stretch svg{transform:scaleX(1.45)}
+.fx-rotate svg{transform:rotate(24deg)}
+.fx-shadow svg{filter:drop-shadow(7px 9px 0 rgba(184,169,201,.95)) saturate(1.9)}
+.fx-blur svg{filter:blur(1.6px) opacity(.75)}
+.well.busy{background:repeating-linear-gradient(45deg,#E28E7B 0 18px,#B8A9C9 18px 36px,#C69C6D 36px 54px,#6B8E78 54px 72px)}
+.well.lavanda-bg{background:var(--lavanda)}
+
+/* downloads */
+.dl-table{display:grid;gap:0}
+.dl-item{display:flex;align-items:center;gap:18px;padding:17px 6px;border-bottom:1px dashed var(--line);flex-wrap:wrap}
+.dl-item:last-child{border-bottom:0}
+.dl-item .thumb{width:64px;height:52px;flex:none;background:var(--well);border:1px solid var(--line);border-radius:12px;display:grid;place-items:center;padding:7px;overflow:hidden}
+.dl-item .thumb.azul{background:var(--azul)}
+.dl-item .thumb svg{max-width:100%;max-height:100%;width:auto;height:auto}
+.dl-item .info{flex:1;min-width:190px}
+.dl-item .info strong{display:block;font-size:1rem}
+.dl-item .info span{color:var(--muted);font-size:.9rem}
+
+/* crédito do designer — VICCS Design */
+.designer-credit{display:flex;align-items:center;gap:12px;margin-top:26px;text-decoration:none;max-width:34rem}
+.designer-credit img{width:34px;height:34px;border-radius:9px;flex:none}
+.designer-credit span{font-size:.92rem;color:var(--muted);line-height:1.45}
+.designer-credit strong{color:var(--ink)}
+.designer-credit:hover span{text-decoration:underline;text-underline-offset:3px}
+.colophon{margin-top:90px;background:#262E2F;color:#F2EFE9;padding:74px 0 78px;position:relative;overflow:hidden}
+.colophon::before{content:"";position:absolute;inset:0 auto auto 0;width:100%;height:5px;
+  background:linear-gradient(90deg,#A32B2B,#5A1515 55%,#2D3636)}
+.colophon .sec-num{color:#E0A3A3}
+.colophon h2{font-size:clamp(1.9rem,4.4vw,2.7rem);margin:8px 0 14px}
+.colophon-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:52px;align-items:start;margin-top:38px}
+.colophon-logo{width:min(340px,100%);height:auto;display:block}
+.colophon p{color:#C9D1D1;font-size:1.04rem}
+.colophon p+p{margin-top:16px}
+.colophon p strong{color:#F2EFE9}
+.colophon-roles{display:flex;flex-wrap:wrap;gap:9px;margin:24px 0 28px}
+.colophon-roles span{border:1px solid #46514F;border-radius:999px;padding:6px 14px;font-size:.88rem;font-weight:700;color:#E7E2D8}
+.btn-viccs{display:inline-flex;align-items:center;gap:9px;border-radius:999px;padding:12px 24px;font-weight:800;
+  font-size:.97rem;text-decoration:none;background:#A32B2B;color:#FFF7F2;transition:background .15s,transform .15s}
+.btn-viccs:hover{background:#8C2424;transform:translateY(-1px)}
+.foot-credit{display:flex;align-items:center;gap:12px;margin-top:34px;padding-top:24px;border-top:1px dashed rgba(250,246,239,.3);flex-wrap:wrap}
+.foot-credit img{width:28px;height:28px;border-radius:8px;flex:none}
+.foot-credit p{font-size:.92rem;color:#CBD8E2}
+.foot-credit strong{color:var(--off)}
+.foot-credit a{font-weight:800;text-underline-offset:3px;color:var(--off)}
+@media (max-width:860px){.colophon-grid{grid-template-columns:1fr;gap:36px}}
+@media (max-width:680px){.colophon{padding:56px 0 62px}}
+
+footer{margin-top:0;background:var(--azul);color:var(--off);padding:44px 0 60px}
+.foot-grid{display:flex;gap:30px;align-items:center;flex-wrap:wrap}
+.foot-grid .asset{width:min(260px,80vw);flex:none}
+.foot-grid p{color:#CBD8E2;max-width:36rem}
+.foot-grid p strong{color:var(--off)}
+#toast{position:fixed;left:50%;bottom:calc(26px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+  transform:translate(-50%,80px);background:var(--azul);color:var(--off);font-weight:800;font-size:.94rem;
+  padding:13px 24px;border-radius:999px;box-shadow:0 16px 40px rgba(0,0,0,.3);opacity:0;transition:.3s;z-index:99;pointer-events:none;max-width:92vw;text-align:center}
+#toast.show{transform:translate(-50%,0);opacity:1}
+
+@media (max-width:960px){
+  .hero-grid{grid-template-columns:1fr;gap:34px}
+  .act-grid,.color-grid,.el-grid,.dont-grid,.build-grid{grid-template-columns:repeat(2,1fr)}
+  .combo-row{grid-template-columns:repeat(2,1fr)}
+  .posts{grid-template-columns:1fr;max-width:420px}
+}
+@media (max-width:680px){
+  section{padding-top:56px}
+  .logo-grid,.two-col,.app-grid,.act-grid,.color-grid,.el-grid,.dont-grid,.build-grid,.journey-steps{grid-template-columns:1fr}
+  .nav-brand .brand-name{display:none}
+  .nav-in{flex-wrap:wrap;padding-top:8px;padding-bottom:8px;row-gap:2px}
+  .nav-links{flex-wrap:wrap;overflow-x:visible;margin-left:0}
+  .nav-links a{padding:8px 10px;font-size:.88rem}
+  .journey{padding:28px 22px}
+  .hier div{grid-template-columns:1fr;gap:4px}
+  .well{min-height:230px;padding:28px 20px}
+  .sig{flex-wrap:wrap}
+  .bcard{padding:20px}
+  .bcard.front .asset{width:190px}
+}
+</style>
+</head>
+<body>
+
+<nav aria-label="Seções do manual">
+  <div class="wrap nav-in">
+    <a class="nav-brand" href="#topo"><span class="mark asset" data-asset="simbolo"></span><span class="brand-name">Lucineide Oliveira</span></a>
+    <div class="nav-links">
+      <a href="#conceito">Conceito</a><a href="#logo">Logo</a><a href="#cores">Cores</a>
+      <a href="#tipografia">Tipografia</a><a href="#elementos">Elementos</a>
+      <a href="#aplicacoes">Aplicações</a><a href="#usos">Usos incorretos</a><a href="#downloads">Downloads</a><a href="#designer">Designer</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="topo">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <span class="chip"><span class="dot" style="background:var(--verde)"></span>Manual de Identidade Visual · v1.0 · dezembro de 2026</span>
+        <h1>Do emaranhado<br>ao <em>caminho</em>.</h1>
+        <p class="lede">Identidade visual de <strong>Lucineide Oliveira</strong>, psicóloga comportamental com atuação em
+        Análise Comportamental e ACT (Terapia de Aceitação e Compromisso). Uma marca que não promete apagar
+        pensamentos difíceis — ela mostra o movimento de se desenrolar deles e seguir na direção dos valores.</p>
+        <div class="hero-chips">
+          <span class="chip">CRP 03/36692</span>
+          <span class="chip">Atendimento presencial e online</span>
+          <span class="chip">@Psi.lucineideoliveira</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-azul" href="#downloads">Baixar arquivos da marca</a>
+          <a class="btn btn-ghost" href="#conceito">Entender o conceito</a>
+        </div>
+        <a class="designer-credit" href="#designer">
+          <img src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyBpZD0iQ2FtYWRhXzIiIGRhdGEtbmFtZT0iQ2FtYWRhIDIiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgeG1sbnM6eGxpbms9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGxpbmsiIHZpZXdCb3g9IjAgMCA3MTcuMDkgNzE3LjA5Ij4KICA8ZGVmcz4KICAgIDxzdHlsZT4KICAgICAgLmNscy0xIHsKICAgICAgICBmaWxsOiB1cmwoI0dyYWRpZW50ZV9zZW1fbm9tZV85KTsKICAgICAgfQoKICAgICAgLmNscy0yIHsKICAgICAgICBmaWxsOiAjZmZmOwogICAgICB9CgogICAgICAuY2xzLTMgewogICAgICAgIGZpbGw6ICNhMzJiMmI7CiAgICAgIH0KICAgIDwvc3R5bGU+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9IkdyYWRpZW50ZV9zZW1fbm9tZV85IiBkYXRhLW5hbWU9IkdyYWRpZW50ZSBzZW0gbm9tZSA5IiB4MT0iMTY1LjUyIiB5MT0iMTcyLjcyIiB4Mj0iNjUxLjEyIiB5Mj0iNjQwLjIxIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzMzMyIvPgogICAgICA8c3RvcCBvZmZzZXQ9Ii44NCIgc3RvcC1jb2xvcj0iIzFhMWExYSIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICA8L2RlZnM+CiAgPGcgaWQ9IlZJQ0NTX0Rlc2lnbl9fMjAyN19Mb2dvIiBkYXRhLW5hbWU9IlZJQ0NTX0Rlc2lnbiBfMjAyN19Mb2dvIj4KICAgIDxnPgogICAgICA8cmVjdCBjbGFzcz0iY2xzLTEiIHdpZHRoPSI3MTcuMDkiIGhlaWdodD0iNzE3LjA5IiByeD0iMTA0LjU3IiByeT0iMTA0LjU3Ii8+CiAgICAgIDxnPgogICAgICAgIDxwYXRoIGNsYXNzPSJjbHMtMiIgZD0iTTc0LjUsMTY3Ljc2aDE3MS45MnY2LjIyYy0xLjk1LS43Ny0xMC43MS00LTIwLjQ4LDAtMTAuMDQsNC4xMS0xMy45NSwxMi45LTE1LDE1LjM2LTMuNjYsOC42MS0yLjExLDE2LjM4LTEuNDYsMTkuMDIsMzkuNDYsOTEuMjcsNzguOTIsMTgyLjU1LDExOC4zOCwyNzMuODIsMS4yNyw0LjkzLDIuNTMsOS44NiwzLjgsMTQuNzlsLTMxLjA5LDQ3LjU1LTguMDUsNC4wMkwxNDMuNjMsMjIxLjUzYy0yLjM5LTYuNTMtNy4wNC0xNi40Ny0xNi4wOS0yNS45Ny0zLjg5LTQuMDgtMTIuODEtMTMuMjItMjcuOC0xOC4yOS0xMC41LTMuNTUtMTkuNjgtMy42NS0yNS4yNC0zLjI5di02LjIyWiIvPgogICAgICAgIDxnPgogICAgICAgICAgPHBhdGggY2xhc3M9ImNscy0zIiBkPSJNMzM2LjA0LDQ4OS4zYzcuNzctNTcuNzgsMjEuODEtOTQuMDMsMzMuODYtMTE2Ljk3LDEwLjMtMTkuNiwxNi4wMy0zMi42NywyNy40OS01OC43OSw3LjU1LTE3LjIxLDExLjYxLTI3LjQ1LDE0LjI4LTQxLjAyLDMuNjctMTguNjIsMi45OC0zNC41NSwxLjc2LTQ1LjI5LDUuNjksMTUuMjksMTIuNzQsMzkuNzUsMTIuNzUsNzAuMzYuMDIsMzYtOS43LDYyLjU1LTE0Ljk1LDc2LjUxLTEwLjQ0LDI3Ljc0LTIzLjQ1LDQ2LjQtNDAuNDUsNzAuOC0xMy4yNCwxOS0yNS41OSwzMy45Ni0zNC43NCw0NC40MVoiLz4KICAgICAgICAgIDxwYXRoIGNsYXNzPSJjbHMtMyIgZD0iTTM3Mi4wOSwyNzcuMjJjMi4xNi04LjYzLDQuMTktMjEuNjIsMS45OS0zNy4wNC0xLjEyLTcuODQtMy4xLTIwLjY5LTEyLjA3LTM0LjM5LTkuNC0xNC4zNS0yMS4yNi0yMS41OC0yNS4xMy0yMy43OC0xOC44OS0xMC43Ni0zNy4yOC05Ljg3LTQ0LjM3LTkuMTR2LTUuMTJjMzMuNDcuMjcsNjYuOTQuNTUsMTAwLjQxLjgyLDI4LjkzLjM2LDU3Ljg2LjcyLDg2Ljc5LDEuMDgsMjIuMiwyLjQ3LDM5Ljg4LDguMTksNTIuMDMsMTMuMSwyMS4zMSw4LjYxLDM1LjQ2LDE4LjcyLDM4LjQxLDIwLjg1LDE3Ljg0LDEyLjkzLDI5LjM0LDI2LjYxLDM1LjQ4LDM0Ljc1LDMuNDgsNC42MiwxMS42MywxNS45MywxOS4wMiwzMi4xOSw3LjM1LDE2LjE4LDEwLjM1LDI5LjM0LDEyLjQ0LDM4Ljc4LDUuNzEsMjUuNzUsNS41Niw0Ni4wNSw1LjQ5LDUwLjg1LS40NCwyOC4xMy02LjUxLDQ5LjQxLTkuMTQsNTcuOC04LjY0LDI3LjQ5LTIxLjA5LDQ2LjItMjUuNjEsNTIuNjgtMTMuNDcsMTkuMy0yNy4xNSwzMS4wOC0zMS4wOSwzNC4zOS0zLjcxLDMuMTEtMTYuNTEsMTMuNTgtMzUuODUsMjMuMDUtMy44NCwxLjg4LTIxLjQxLDEwLjMyLTQ3LjE5LDE1LjczLTE0Ljc5LDMuMTEtMjUuNjIsMy44MS00MC45Nyw0Ljc2LTI1LjI4LDEuNTUtMzcuOTYuMzQtNzcuOTEsMC0xNS44OC0uMTMtMjguNzgtLjA3LTM2Ljk0LDBsMjEuMjItMjkuMjZjNi4yNywzLjU0LDE0Ljc2LDcuNzQsMjUuMjQsMTEuMzQsNi40NiwyLjIyLDE5LjQ4LDYuMiwzNi41OCw3LjY4LDcuNjQuNjYsMjAuMTIsMS42NiwzNi4yMS0xLjEsNi45OS0xLjIsMjAuNDMtNC4xLDM1Ljg1LTExLjcxLDUuODMtMi44OCwxOS4xNS05Ljk5LDMyLjkyLTIzLjA1LDE4LjI0LTE3LjMsMjYuOC0zNS4xLDM0LjAyLTUwLjQ4LDMuNzMtNy45NSwxMy42My0zMC4zMiwxOC4yOS02MS40NSw0LjI0LTI4LjMxLDIuMDktNTAuMTMuMzctNjYuNTgtMS42MS0xNS4zNC0zLjk4LTM2LjU3LTEzLjUzLTYyLjU1LTYuODgtMTguNzItMTIuODctMzUuMDEtMjguNTMtNTAuODUtMi43OC0yLjgxLTE0Ljg3LTE0LjcxLTM0LjM4LTIzLjQxLTguMDktMy42MS0xNy4zMy03LjYzLTMwLjM2LTguNDEtNi44My0uNDEtMTguMjctLjE1LTMxLjA5LDQuNzYtMTIuNTcsNC44MS0yMC40MywxMS43OC0yNS42MSwxNi40Ni0xNC40NywxMy4wOC0yMS4zLDI3LjEyLTI1Ljk3LDM2Ljk1LTQuMjcsOC45OS05LjYyLDIyLjcyLTEyLjI1LDQwLjUxLTEuNTgtLjA2LTMuMTUtLjEyLTQuNzMtLjE4WiIvPgogICAgICAgIDwvZz4KICAgICAgPC9nPgogICAgPC9nPgogIDwvZz4KPC9zdmc+" alt="Símbolo da VICCS Design" width="34" height="34">
+          <span>Identidade visual criada por <strong>VICCS Design</strong> — Paulo Vinicios, designer gráfico</span>
+        </a>
+      </div>
+      <div class="stage">
+        <div class="asset" data-asset="principal" role="img" aria-label="Logo principal de Lucineide Oliveira: arco aberto com espiral e folhas sobre o nome"></div>
+        <p class="stage-cap">Assinatura principal — versão vertical sobre off-white quente</p>
+      </div>
+    </div>
+
+    <div class="proportion" aria-hidden="true">
+      <span style="width:45%;background:#FAF6EF"></span><span style="width:25%;background:#1E354D"></span>
+      <span style="width:15%;background:#6B8E78"></span><span style="width:7%;background:#C69C6D"></span>
+      <span style="width:5%;background:#E28E7B"></span><span style="width:3%;background:#B8A9C9"></span>
+    </div>
+    <p class="prop-legend">
+      <span>Off-white 45%</span><span>Azul Serenidade 25%</span><span>Verde Botânico 15%</span>
+      <span>Ocre 7%</span><span>Coral 5%</span><span>Lavanda 3% — só acento</span>
+    </p>
+  </div>
+</header>
+
+<main class="wrap">
+
+<!-- 01 CONCEITO -->
+<section id="conceito">
+  <div class="sec-head">
+    <p class="sec-num">01 · Conceito e narrativa</p>
+    <h2>Flexibilidade psicológica, desenhada</h2>
+    <p>O símbolo — chamado internamente de <strong>“espiral que floresce”</strong> — traduz os seis processos da ACT
+    em um único gesto contínuo. Nada de cérebro literal ou borboleta infantil: a transformação aparece como
+    uma <em>asa-folha</em>, sugerida, adulta e serena. A base é azul e verde; a lavanda entra apenas como um
+    respiro de equilíbrio, nunca como cor dominante.</p>
+  </div>
+
+  <div class="journey">
+    <h3>A linha que se desenrola</h3>
+    <p>O elemento narrativo central da marca: à esquerda, o emaranhado de pensamentos com os quais a pessoa está
+    fundida; no meio, a linha se organiza em espiral — notar, respirar, voltar ao presente; à direita, ela vira
+    caule e folha: ação comprometida na direção dos valores.</p>
+    <div class="asset" data-asset="elemento-linha" role="img" aria-label="Linha emaranhada que se desenrola em espiral e termina em folhas"></div>
+    <div class="journey-steps">
+      <div><strong>1 · Emaranhado</strong><span>Fusão cognitiva: pensamentos tomados como verdades absolutas.</span></div>
+      <div><strong>2 · Espiral</strong><span>Desfusão e momento presente: observar o pensamento sem lutar com ele.</span></div>
+      <div><strong>3 · Folha</strong><span>Valores e ação comprometida: crescer na direção do que importa.</span></div>
+    </div>
+  </div>
+
+  <div class="grid act-grid" style="margin-top:20px">
+    <article class="card act-card">
+      <div class="glyph"><svg viewBox="0 0 48 48" fill="none" stroke="#1E354D" stroke-width="3.4" stroke-linecap="round"><path d="M38 15 A17 17 0 1 1 27 8"/></svg></div>
+      <h3>Aceitação</h3>
+      <p>O arco não se fecha. A marca não desenha uma muralha contra a experiência interna — desenha abertura para senti-la sem precisar vencê-la.</p>
+      <p class="maps">No símbolo → o arco aberto</p>
+    </article>
+    <article class="card act-card">
+      <div class="glyph"><svg viewBox="0 0 48 48" fill="none" stroke="#C69C6D" stroke-width="3.2" stroke-linecap="round"><path d="M24 24 m-15 0 a15 15 0 1 1 15 15 a10 10 0 1 0 -10 -10 a5.5 5.5 0 1 1 5.5 5.5"/></svg></div>
+      <h3>Desfusão cognitiva</h3>
+      <p>O emaranhado não é cortado nem apagado: ele se desenrola em espiral. Pensamentos continuam existindo — só deixam de comandar.</p>
+      <p class="maps">No símbolo → a espiral ocre</p>
+    </article>
+    <article class="card act-card">
+      <div class="glyph"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="7" fill="#E28E7B"/><circle cx="24" cy="24" r="15" fill="none" stroke="#E28E7B" stroke-width="2.4" stroke-dasharray="3 6" stroke-linecap="round"/></svg></div>
+      <h3>Momento presente</h3>
+      <p>Um ponto coral no centro da espiral: o aqui-e-agora como lugar de retorno, e o calor humano da relação terapêutica.</p>
+      <p class="maps">No símbolo → o ponto coral</p>
+    </article>
+    <article class="card act-card">
+      <div class="glyph"><svg viewBox="0 0 48 48" fill="none" stroke="#1E354D" stroke-width="3" stroke-linecap="round"><circle cx="24" cy="24" r="17" stroke-dasharray="4 6"/><circle cx="24" cy="24" r="4.5" fill="#6B8E78" stroke="none"/></svg></div>
+      <h3>Eu-como-contexto</h3>
+      <p>O arco funciona como céu que contém as nuvens: a pessoa é o contexto onde pensamentos passam, não os pensamentos em si.</p>
+      <p class="maps">No símbolo → o arco como continente</p>
+    </article>
+    <article class="card act-card">
+      <div class="glyph"><svg viewBox="0 0 48 48"><path d="M24 42 C10 32 8 14 24 5 C40 14 38 32 24 42Z" fill="#6B8E78"/><path d="M24 38 C24 28 24 18 24 9" stroke="#FAF6EF" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg></div>
+      <h3>Valores</h3>
+      <p>As folhas apontam para fora e para cima: direções escolhidas de vida, como uma planta que cresce orientada pela luz.</p>
+      <p class="maps">No símbolo → a folha verde</p>
+    </article>
+    <article class="card act-card">
+      <div class="glyph"><svg viewBox="0 0 48 48" fill="none" stroke="#4F6B5A" stroke-width="3.4" stroke-linecap="round"><path d="M8 40 C20 38 26 30 30 18"/><path d="M30 18 l-1 9 M30 18 l-9 1" /></svg></div>
+      <h3>Ação comprometida</h3>
+      <p>O caule sai da espiral e alcança a folha: sair do insight para o comportamento, passo a passo, mesmo com desconforto presente.</p>
+      <p class="maps">No símbolo → o caule que conecta</p>
+    </article>
+  </div>
+
+  <div class="grid two-col" style="margin-top:20px">
+    <article class="card">
+      <h3>Análise Comportamental na forma</h3>
+      <p>A identidade evita a promessa de “mente vazia” e o clichê do cérebro. Em vez disso, comunica processo:</p>
+      <ul class="clean">
+        <li><strong>Contexto antes de rótulo</strong> — o arco representa o ambiente e a história que dão função ao comportamento.</li>
+        <li><strong>Repertório que se amplia</strong> — a linha ganha novas voltas e termina em folha: novas respostas possíveis.</li>
+        <li><strong>Generalização</strong> — os elementos de apoio (ramo, padrão, linha) repetem o gesto em qualquer peça, como um comportamento que se mantém fora da sessão.</li>
+      </ul>
+    </article>
+    <article class="card">
+      <h3>Tom de voz</h3>
+      <p>Acolhedor, claro e sem promessas de cura. A marca fala de processo, não de milagre.</p>
+      <ul class="clean">
+        <li>Prefira: “notar”, “abrir espaço”, “seguir na direção de”, “passo possível”.</li>
+        <li class="coral">Evite: “elimine a ansiedade”, “mente positiva sempre”, “cura em X sessões”.</li>
+        <li class="ocre">Psicoeducação com exemplos do cotidiano; jargão da ACT sempre traduzido.</li>
+      </ul>
+    </article>
+  </div>
+
+  <div class="callout" style="margin-top:20px">
+    <h3>Sobre o lilás — a preocupação da cliente, resolvida por regra</h3>
+    <p>A Lavanda Calma <strong>nunca</strong> é fundo dominante, cor de texto ou cor principal de uma peça.
+    Ela aparece só na folha menor do símbolo e em detalhes pontuais, ocupando cerca de <strong>3% da composição
+    (teto de 10%)</strong>. A leitura da marca é azul profundo + verde botânico sobre off-white quente — serenidade
+    e crescimento — com ocre e coral como acentos de luz e empatia. Assim, o lilás traz equilíbrio sem
+    infantilizar nem “esfriar” a comunicação clínica.</p>
+  </div>
+</section>
+
+<!-- 02 LOGO -->
+<section id="logo">
+  <div class="sec-head">
+    <p class="sec-num">02 · Logo e variações</p>
+    <h2>Assinaturas oficiais</h2>
+    <p>Todas as versões abaixo são vetores reais: baixe em <strong>SVG</strong> (editável, para gráfica e design) ou
+    <strong>PNG</strong> com fundo transparente, gerado na hora a partir do vetor. Escolha o tamanho do PNG:</p>
+  </div>
+  <div class="toolbar" role="group" aria-label="Tamanho do PNG">
+    <span class="lbl">PNG com largura de</span>
+    <div class="seg" id="png-size">
+      <button type="button" data-size="1024" aria-pressed="false">1024 px</button>
+      <button type="button" data-size="2048" aria-pressed="true">2048 px</button>
+      <button type="button" data-size="4096" aria-pressed="false">4096 px</button>
+    </div>
+    <span class="small">O favicon é sempre exportado em 512 × 512 px.</span>
+  </div>
+
+  <div class="grid logo-grid" id="logo-cards"></div>
+
+  <div class="grid build-grid" style="margin-top:20px">
+    <article class="card">
+      <h3>Construção</h3>
+      <p class="small" style="margin-bottom:16px">Arco e espiral nascem de círculos concêntricos; as folhas seguem o
+      eixo de saída da espiral (NE), reforçando a ideia de direção. Não redesenhe: use os arquivos.</p>
+      <div class="blueprint"><div class="asset" data-asset="construcao"></div></div>
+    </article>
+    <article class="card">
+      <h3>Área de respiro</h3>
+      <p class="small" style="margin-bottom:16px">Mantenha ao redor da assinatura um espaço livre igual a
+      <em>x</em> — a altura da folha menor. Nenhum texto, borda ou imagem entra nessa área.</p>
+      <div class="respiro">
+        <span class="x" style="top:8px;left:14px">x</span><span class="x" style="top:8px;right:14px">x</span>
+        <span class="x" style="bottom:8px;left:14px">x</span><span class="x" style="bottom:8px;right:14px">x</span>
+        <div class="asset" data-asset="horizontal"></div>
+      </div>
+    </article>
+    <article class="card">
+      <h3>Tamanho mínimo</h3>
+      <p class="small" style="margin-bottom:16px">Símbolo: ≥ 24 px em tela e ≥ 8 mm impresso. Assinatura horizontal:
+      ≥ 120 px / 35 mm. Vertical: ≥ 90 px / 28 mm. Abaixo disso, use só o símbolo.</p>
+      <div class="sizes" id="size-demo"></div>
+    </article>
+  </div>
+</section>
+
+<!-- 03 CORES -->
+<section id="cores">
+  <div class="sec-head">
+    <p class="sec-num">03 · Paleta de cores</p>
+    <h2>Serenidade com raízes</h2>
+    <p>Cinco cores oficiais mais o off-white quente de fundo. Toque em um cartão para copiar o HEX.
+    A proporção de uso é a mesma da faixa no topo desta página.</p>
+  </div>
+  <div class="grid color-grid" id="color-grid"></div>
+
+  <div class="combo-row">
+    <div class="combo" style="background:#FAF6EF;color:#1E354D"><strong>Texto principal</strong><span>Azul Serenidade sobre Off-white</span></div>
+    <div class="combo" style="background:#1E354D;color:#FAF6EF"><strong>Peças de impacto</strong><span>Off-white sobre Azul Serenidade</span></div>
+    <div class="combo" style="background:#6B8E78;color:#FAF6EF"><strong>Destaques vivos</strong><span>Off-white sobre Verde Botânico</span></div>
+    <div class="combo" style="background:#FAF6EF;color:#4F6B5A"><strong>Detalhes e links</strong><span>Verde escuro derivado sobre Off-white</span></div>
+  </div>
+  <p class="small" style="margin-top:16px">Para texto pequeno sobre off-white, use o Azul Serenidade ou o verde escuro
+  derivado <strong>#4F6B5A</strong> (versão aprofundada do Verde Botânico). Ocre, coral e lavanda são acentos gráficos —
+  não use essas cores em textos longos nem como fundo de grandes áreas.</p>
+</section>
+
+<!-- 04 TIPOGRAFIA -->
+<section id="tipografia">
+  <div class="sec-head">
+    <p class="sec-num">04 · Tipografia</p>
+    <h2>Lora + Mulish</h2>
+    <p>Duas famílias gratuitas (Google Fonts), com licença aberta para uso comercial em peças impressas e digitais.</p>
+  </div>
+  <div class="grid two-col">
+    <article class="card type-spec">
+      <span class="chip">Títulos e lettering</span>
+      <p class="big">Lucineide <em>Oliveira</em></p>
+      <p class="glyphs">Lora — AaBbCcDdEeFfGg 0123456789<br>áàâãéêíóôõúç ÁÀÂÃÉÊÍÓÔÕÚÇ</p>
+      <p class="small" style="margin-top:14px">Serifada quente e humana, sem o peso clínico de fontes corporativas.
+      No lettering, “Lucineide” em Lora Medium e “Oliveira” em itálico — o gesto de assinatura pessoal.</p>
+    </article>
+    <article class="card type-spec">
+      <span class="chip">Textos e interface</span>
+      <p class="big sans-big">Presença e clareza</p>
+      <p class="glyphs">Mulish — AaBbCcDdEeFfGg 0123456789<br>áàâãéêíóôõúç ÁÀÂÃÉÊÍÓÔÕÚÇ</p>
+      <p class="small" style="margin-top:14px">Sans humanista e legível em tamanhos pequenos: corpo de texto,
+      legendas, formulários e o descritor “PSICÓLOGA COMPORTAMENTAL” em caixa-alta espaçada.</p>
+    </article>
+  </div>
+  <article class="card" style="margin-top:20px">
+    <h3>Hierarquia recomendada</h3>
+    <div class="hier">
+      <div><span class="tag">Título</span><span class="h-title">Quando o pensamento aperta</span></div>
+      <div><span class="tag">Subtítulo</span><span class="h-sub">notar, respirar e seguir</span></div>
+      <div><span class="tag">Corpo</span><span class="h-body">Texto em Mulish Regular, entrelinha generosa (1,6), frases curtas e exemplos do cotidiano. Evite blocos longos em caixa-alta.</span></div>
+      <div><span class="tag">Rótulo</span><span class="h-caption">Psicóloga Comportamental · ACT</span></div>
+    </div>
+  </article>
+</section>
+
+<!-- 05 ELEMENTOS -->
+<section id="elementos">
+  <div class="sec-head">
+    <p class="sec-num">05 · Elementos gráficos de apoio</p>
+    <h2>Um repertório, não enfeites</h2>
+    <p>Cada elemento repete um gesto do símbolo e pode ser usado sozinho em posts, papelaria e sinalização —
+    sempre nas cores oficiais e com a lavanda como acento mínimo. Todos com download em SVG e PNG.</p>
+  </div>
+  <div class="grid el-grid" id="element-cards"></div>
+</section>
+
+<!-- 06 APLICAÇÕES -->
+<section id="aplicacoes">
+  <div class="sec-head">
+    <p class="sec-num">06 · Aplicações</p>
+    <h2>A marca no mundo</h2>
+    <p>Modelos de referência para os pontos de contato principais.</p>
+  </div>
+
+  <div class="grid app-grid">
+    <article class="card">
+      <h3>Instagram — perfil</h3>
+      <p class="small" style="margin-bottom:20px">Foto de perfil: símbolo em versão negativa sobre Azul Serenidade
+      (arquivo “favicon / avatar”). Bio direta, com CRP visível.</p>
+      <div class="phone"><div class="phone-screen">
+        <div class="ig-top">
+          <div class="ig-avatar asset" data-asset="simbolo-negativo"></div>
+          <div class="ig-stats">
+            <span><strong>—</strong>publicações</span><span><strong>—</strong>seguidores</span><span><strong>—</strong>seguindo</span>
+          </div>
+        </div>
+        <p class="ig-user">psi.lucineideoliveira</p>
+        <p class="ig-bio"><strong>Lucineide Oliveira</strong><br>
+        Psicóloga Comportamental · ACT<br>
+        CRP 03/36692<br>
+        Atendimento presencial e online<br>
+        Agendamento pelo link abaixo</p>
+        <div class="ig-btns"><span>Seguir</span><span>Mensagem</span></div>
+        <div class="ig-high">
+          <figure><span class="ring" data-glyph="espiral"></span>ACT</figure>
+          <figure><span class="ring" data-glyph="folha"></span>Valores</figure>
+          <figure><span class="ring" data-glyph="arco"></span>Sobre mim</figure>
+          <figure><span class="ring" data-glyph="ponto"></span>Agenda</figure>
+        </div>
+      </div></div>
+    </article>
+
+    <article class="card">
+      <h3>Cartão de visita — 85 × 55 mm</h3>
+      <p class="small" style="margin-bottom:20px">Frente em Azul Serenidade com assinatura negativa; verso claro com os dados essenciais.</p>
+      <div class="bcard front"><div class="asset" data-asset="negativa"></div></div>
+      <div class="bcard back" style="margin-top:16px">
+        <div class="asset" data-asset="horizontal"></div>
+        <p class="data"><strong>Lucineide Oliveira</strong> · CRP 03/36692<br>
+        Psicóloga Comportamental — Análise Comportamental e ACT<br>
+        @Psi.lucineideoliveira · Atendimento presencial e online</p>
+      </div>
+    </article>
+  </div>
+
+  <h3 class="serif" style="font-size:1.5rem;margin:38px 0 6px">Posts para redes sociais</h3>
+  <p class="small" style="margin-bottom:18px">Três modelos-base: reflexão (azul), psicoeducação (claro) e agenda (verde).
+  Símbolo pequeno no topo, uma ideia por peça, assinatura no rodapé.</p>
+  <div class="posts">
+    <div class="post azul">
+      <div class="p-mark asset" data-asset="simbolo-negativo"></div>
+      <h4>Você não precisa vencer cada pensamento para seguir na direção do que importa.</h4>
+      <p>Na ACT, o caminho não é silenciar a mente — é abrir espaço e continuar.</p>
+      <p class="p-foot">@Psi.lucineideoliveira</p>
+    </div>
+    <div class="post claro">
+      <div class="p-mark asset" data-asset="simbolo"></div>
+      <h4>Desfusão, em 3 gestos</h4>
+      <p><strong>1.</strong> Note: “estou tendo o pensamento de que…”<br>
+      <strong>2.</strong> Nomeie a história que a mente conta.<br>
+      <strong>3.</strong> Volte a atenção para o passo presente.</p>
+      <p class="p-foot">Psicoeducação · ACT</p>
+    </div>
+    <div class="post verde">
+      <div class="p-mark asset" data-asset="simbolo-negativo"></div>
+      <h4>Atendimento presencial e online</h4>
+      <p>Psicoterapia com base em Análise Comportamental e ACT.<br>CRP 03/36692</p>
+      <p class="p-foot">Agende pelo link da bio</p>
+    </div>
+  </div>
+
+  <div class="grid app-grid" style="margin-top:20px">
+    <article class="card">
+      <h3>Placa da clínica</h3>
+      <p class="small" style="margin-bottom:20px">Painel em Azul Serenidade, assinatura negativa centralizada.</p>
+      <div class="placa">
+        <div class="asset" data-asset="negativa"></div>
+        <p class="addr">Atendimento presencial e online · CRP 03/36692</p>
+      </div>
+      <h3 style="margin-top:30px">Assinatura de e-mail</h3>
+      <div class="sig" style="margin-top:14px">
+        <div class="asset" data-asset="simbolo"></div>
+        <div class="vline"></div>
+        <div>
+          <strong>Lucineide Oliveira</strong>
+          <p>Psicóloga Comportamental · CRP 03/36692<br>
+          Análise Comportamental e ACT · Presencial e online<br>
+          @Psi.lucineideoliveira</p>
+        </div>
+      </div>
+    </article>
+    <article class="card">
+      <h3>Papelaria — folha timbrada</h3>
+      <p class="small" style="margin-bottom:20px">Cabeçalho com assinatura horizontal, filete verde→ocre e rodapé com
+      registro profissional. Serve para declarações, relatórios e receituário.</p>
+      <div class="sheet">
+        <div class="asset" data-asset="horizontal"></div>
+        <div class="rule"></div>
+        <div class="lines"><i style="width:42%"></i><i style="width:100%"></i><i style="width:96%"></i><i style="width:100%"></i><i style="width:64%"></i></div>
+        <div class="foot"><span>Lucineide Oliveira · CRP 03/36692</span><span>@Psi.lucineideoliveira</span></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- 07 USOS INCORRETOS -->
+<section id="usos">
+  <div class="sec-head">
+    <p class="sec-num">07 · Usos incorretos</p>
+    <h2>O que nunca fazer</h2>
+    <p>Se uma peça precisar de uma dessas alterações para “caber”, o layout está errado — ajuste o layout, não a marca.</p>
+  </div>
+  <div class="grid dont-grid" id="dont-grid"></div>
+</section>
+
+<!-- 08 DOWNLOADS -->
+<section id="downloads">
+  <div class="sec-head">
+    <p class="sec-num">08 · Downloads</p>
+    <h2>Arquivos da marca</h2>
+    <p>SVG é o arquivo-mestre (vetor editável, fundo transparente salvo onde indicado). PNG é gerado do vetor no
+    tamanho escolhido na seção 02, também com transparência — ideal para Canva, redes sociais e documentos.</p>
+  </div>
+  <article class="card"><div class="dl-table" id="dl-table"></div></article>
+  <p class="small" style="margin-top:16px">Dica de uso: para gráfica, envie o SVG da assinatura; para Instagram e
+  WhatsApp, o PNG do símbolo ou do avatar; para documentos do Word/Google Docs, o PNG horizontal em 2048 px.</p>
+</section>
+
+</main>
+
+<!-- 09 COLOFÃO — O DESIGNER -->
+<section class="colophon" id="designer" aria-label="Sobre o designer">
+  <div class="wrap">
+    <p class="sec-num">09 · Colofão</p>
+    <h2>Quem assina esta marca</h2>
+    <div class="colophon-grid">
+      <div>
+        <img class="colophon-logo" src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyBpZD0iQ2FtYWRhXzIiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmVyc2lvbj0iMS4xIiB2aWV3Qm94PSIwIDAgMTQzNi42IDM5Ny4xIj4KICA8IS0tIEdlbmVyYXRvcjogQWRvYmUgSWxsdXN0cmF0b3IgMjkuNS4xLCBTVkcgRXhwb3J0IFBsdWctSW4gLiBTVkcgVmVyc2lvbjogMi4xLjAgQnVpbGQgMTQxKSAgLS0+CiAgPGRlZnM+CiAgICA8c3R5bGU+CiAgICAgIC5zdDAgewogICAgICAgIGZpbGw6ICM1YTE1MTU7CiAgICAgIH0KCiAgICAgIC5zdDEgewogICAgICAgIGZpbGw6ICNmZmY7CiAgICAgIH0KICAgIDwvc3R5bGU+CiAgPC9kZWZzPgogIDxnIGlkPSJWSUNDU19EZXNpZ25fXzIwMjdfTG9nbyI+CiAgICA8ZyBpZD0iTG9nb3MiPgogICAgICA8ZyBpZD0iVklDQ1NfQnJhbmRfQ29sb3IiPgogICAgICAgIDxnPgogICAgICAgICAgPGc+CiAgICAgICAgICAgIDxnPgogICAgICAgICAgICAgIDxwYXRoIGNsYXNzPSJzdDEiIGQ9Ik0xNDM0LjIsMjQxLjNjLTE5LjMsODUtMTUyLjgsNjguNS0yMTIuNyw0M3YtODAuN2MxMi4yLDE2LjEsMTgsMzQuNiwzMS4xLDUwLjYsMjUuNSwzMS4xLDcwLjgsNTguMiwxMTEuNyw0MS41LDI0LjktMTAuMSwzNy44LTM1LjEsMzAtNjEtMjEtNjkuNy0xODQuNy02MC4zLTE3Mi42LTE2NC40LDkuOS04NSwxMzcuMy03NS43LDE5Ni41LTU5LjJ2NjYuMmMtNS41LDEtMy4yLS45LTQuMy0zLTE4LjktMzUuOC00Ny4yLTY1LjMtOTAuMS02OS4yLTU3LjEtNS4zLTg5LjEsNTIuMy00NC4xLDg5LjYsNTAuMiw0MS42LDE3NS42LDUzLjksMTU0LjUsMTQ2LjZoMFoiLz4KICAgICAgICAgICAgICA8cGF0aCBjbGFzcz0ic3QxIiBkPSJNMTE0NywyNDkuMWwtLjQsMTguMmMtMjUuNiwxNS43LTU1LjcsMjkuMS04NS43LDMzLjMtMjM0LjgsMzIuOC0yNjAuOS0zMTguNiw4LjUtMjk5LjksMjIuOCwxLjYsNTIuOCw3LDczLjUsMTUuNXY2My4xYy00LjksMS0zLjMtLjYtNC42LTIuNy0yLjUtMy45LTQtOS40LTYuOS0xMy43LTU3LjUtODcuMS0xNzkuNC03Mi4zLTIwMC43LDM1LTI3LjIsMTM2LjksOTcuOSwyNDAuNSwyMTYuNCwxNTEuMloiLz4KICAgICAgICAgICAgPC9nPgogICAgICAgICAgICA8cGF0aCBjbGFzcz0ic3QwIiBkPSJNODE3LjgsMjY0LjdjLTEuMSw1LjYtMjUuMSwxNy4xLTMxLjcsMjAtNTQuOCwyNC4yLTEyMy4zLDI0LjctMTc0LjMtOC42LTkyLjEtNjAuMS04My4xLTE5OC44LDEwLTI1Myw1Ny44LTMzLjcsMTI5LjUtMjQsMTkxLjktMTB2NjYuMmwtMjEuNy0zMy4yYy02NC42LTY1LjktMTYzLjQtNDkuOC0xODcuMiw0NC43LTI4LjIsMTEyLDU1LjUsMjI5LjEsMTc2LjQsMTgwLjUsMTMuOC01LjUsMjMuNS0xNC41LDM2LjctMjAuMi0uNCw0LjMuOCw5LjQsMCwxMy41aDBaIi8+CiAgICAgICAgICA8L2c+CiAgICAgICAgICA8Zz4KICAgICAgICAgICAgPHBhdGggY2xhc3M9InN0MSIgZD0iTTM1Miw0LjhsLTE4LjcsMTEuNGMtNTUuMSw4My44LTkyLjksMTgwLjMtMTM2LjksMjcwLjktMS43LDMuNS02LjksMTYuOC0xMS4xLDE1LjhMNTMuNCw0My41Yy02LjgtMTEuMS0xMy4zLTIwLjEtMjQuNi0yNy4xTDAsNC44aDEzNC42bC0xNS4yLDYuNWMtMTAuNiw2LjUtMTEuMSwxOC40LTcsMjkuMWw5Ni44LDE5OC4zYzMtLjIsMy4xLTMuMiw0LjItNS4xLDIzLjUtNDUuMiw1OC45LTExOC42LDc0LTE2Ni4yLDUuOS0xOC44LDEyLjItMzkuMy01LTU0LjFsLTE5LjQtOC42aDg5LDBaIi8+CiAgICAgICAgICAgIDxwYXRoIGNsYXNzPSJzdDEiIGQ9Ik00OTYuOSwzMDAuOWgtMTA5LjdjMi44LS40LDEyLjktMi4zLDIwLjctMTEuNCwzLjgtNC40LDYuMy05LjgsNy41LTE1LjQsMS4zLTUuOC42LTExLjEuNC0xNi45LS41LTEzLjktLjctMjcuNy0uNS00MS41LjItMjguMSwxLjQtNTYuMiwyLTg0LjNzLjktNTUuNC0uOS04My4xYzAtLjQsMC0uOCwwLTEuMi0uOC0xMi40LTIuMy0yOC45LTEzLjktMzUuOGwtMTUuMi02LjVoMTA5LjdsLTE1LjIsNi41Yy05LjksNS43LTExLjQsMTUuNS0xMy41LDI1LjgsMS45LDM2LjcuNCw3NC45LS44LDExMy0uNiwxOC4xLTEuMiwzNi4xLTEuMiw1NC4yLDAsMTAuNS4yLDIxLC41LDMxLjUuNCwxMi41LDAsMjUuOCwyLjYsMzguMSwxLjYsNy4xLDQuOCwxNC4xLDEwLjMsMTksNS44LDUuMiwxMi43LDcuMSwxNy4zLDcuOGgwWiIvPgogICAgICAgICAgPC9nPgogICAgICAgIDwvZz4KICAgICAgICA8Zz4KICAgICAgICAgIDxnPgogICAgICAgICAgICA8cGF0aCBjbGFzcz0ic3QxIiBkPSJNNDQ2LjIsMzYwLjVjLTIuMi0zLjUtNS4yLTYuMy05LjEtOC4yLTMuOS0xLjktOC40LTIuOS0xMy41LTIuOWgtMjEuM3Y0Ni45aDIxLjNjNS4xLDAsOS42LTEsMTMuNS0yLjksMy45LTIsNy00LjcsOS4xLTguMiwyLjItMy41LDMuMy03LjYsMy4zLTEyLjNzLTEuMS04LjgtMy4zLTEyLjRaTTQzNC4zLDM4My41Yy0yLjgsMi42LTYuNSwzLjktMTEuMiwzLjloLTkuOXYtMjkuMWg5LjljNC43LDAsOC40LDEuMywxMS4yLDMuOSwyLjgsMi42LDQuMiw2LjIsNC4yLDEwLjZzLTEuNCw4LTQuMiwxMC42aDBaIi8+CiAgICAgICAgICAgIDxwYXRoIGNsYXNzPSJzdDEiIGQ9Ik01MDQuOSwzNDkuNHY4LjdoNDYuMXYtOC43aC00Ni4xWk01MDQuOSwzNjguM3Y4LjRoNDIuM3YtOC40aC00Mi4zWk01MDQuOSwzODcuNnY4LjdoNDcuMnYtOC43aC00Ny4yWiIvPgogICAgICAgICAgICA8cGF0aCBjbGFzcz0ic3QxIiBkPSJNNjQ4LjIsMzc1LjFjLTEuNi0xLjgtMy42LTMuMi01LjktNC0yLjMtLjgtNS4yLTEuNy04LjgtMi41LTMuNS0uOC02LTEuNS03LjctMi4zcy0yLjUtMi0yLjUtMy42LjctMi45LDIuMi0zLjljMS41LTEsMy43LTEuNSw2LjctMS41LDQuMywwLDguNywxLjIsMTMsMy43bDMuMy04LjJjLTIuMi0xLjMtNC42LTIuNC03LjUtMy4xLTIuOC0uNy01LjgtMS4xLTguOC0xLjEtNC4zLDAtNy45LjYtMTAuOSwyLTMsMS4zLTUuMiwzLTYuNyw1LjMtMS41LDIuMi0yLjIsNC43LTIuMiw3LjRzLjgsNS42LDIuNCw3LjVjMS42LDEuOSwzLjYsMy4yLDUuOSw0LjEsMi4zLjksNS4yLDEuNyw4LjgsMi42LDIuMy41LDQuMiwxLDUuNSwxLjUsMS40LjQsMi41LDEsMy40LDEuOC45LjcsMS4zLDEuNywxLjMsMi44cy0uNywyLjctMi4yLDMuN2MtMS41LjktMy44LDEuNC02LjgsMS40cy01LjUtLjQtOC4zLTEuM2MtMi44LS45LTUuMi0yLjEtNy4yLTMuNWwtMy43LDguMmMyLjEsMS42LDQuOSwyLjksOC4zLDMuOSwzLjUsMSw3LDEuNSwxMC44LDEuNXM3LjktLjYsMTAuOS0yYzMtMS4zLDUuMi0zLDYuNy01LjMsMS41LTIuMiwyLjItNC43LDIuMi03LjNzLS44LTUuNi0yLjUtNy40aDBaIi8+CiAgICAgICAgICAgIDxwYXRoIGNsYXNzPSJzdDEiIGQ9Ik03MjguMywzNDkuNHY0Ni45aDEwLjl2LTQ2LjloLTEwLjlaIi8+CiAgICAgICAgICAgIDxwYXRoIGNsYXNzPSJzdDEiIGQ9Ik04NDguMywzODUuOWMtMi41LDEuMy01LjMsMi04LjUsMnMtNS42LS42LTcuOS0xLjljLTIuMy0xLjMtNC4xLTMtNS40LTUuMy0xLjMtMi4zLTItNC45LTItNy44cy43LTUuNiwyLTcuOWMxLjMtMi4zLDMuMS00LDUuNC01LjMsMi4zLTEuMiw1LTEuOSw4LTEuOSw0LjcsMCw4LjgsMS44LDEyLjEsNS4zbDctNi41Yy0yLjMtMi42LTUuMS00LjYtOC41LTYtMy40LTEuNC03LjEtMi4xLTExLjItMi4xcy05LjMsMS0xMy4zLDMuMWMtMy45LDIuMS03LDUtOS4yLDguNy0yLjIsMy43LTMuMyw3LjktMy4zLDEyLjVzMS4xLDguOCwzLjMsMTIuNWMyLjIsMy43LDUuMyw2LjYsOS4yLDguNywzLjksMi4xLDguMywzLjEsMTMuMiwzLjFzNi44LS41LDEwLjEtMS41YzMuNC0xLDYuMy0yLjUsOC45LTQuNHYtMTloLTkuOXYxMy43aDBaIi8+CiAgICAgICAgICAgIDxwYXRoIGNsYXNzPSJzdDEiIGQ9Ik05NDkuOCwzNDkuNHYyOC41bC0yMy4zLTI4LjVoLTl2NDYuOWgxMC43di0yOC41bDIzLjQsMjguNWg4Ljl2LTQ2LjloLTEwLjdaIi8+CiAgICAgICAgICA8L2c+CiAgICAgICAgICA8cmVjdCBjbGFzcz0ic3QxIiB4PSIxOTQuMSIgeT0iMzcwLjMiIHdpZHRoPSIxNzYuNCIgaGVpZ2h0PSI1LjEiLz4KICAgICAgICAgIDxyZWN0IGNsYXNzPSJzdDEiIHg9Ijk5NS41IiB5PSIzNjkuOCIgd2lkdGg9IjE3Ni40IiBoZWlnaHQ9IjUuMSIvPgogICAgICAgIDwvZz4KICAgICAgPC9nPgogICAgPC9nPgogIDwvZz4KPC9zdmc+" alt="Logotipo da VICCS Design em branco sobre fundo grafite">
+      </div>
+      <div>
+        <p>Esta identidade foi concebida, desenhada e desenvolvida por <strong>Paulo Vinicios</strong>,
+        designer gráfico à frente da <strong>VICCS Design</strong> — do conceito e do símbolo em vetor
+        a este manual, pensado para a Lucineide usar a marca com autonomia no dia a dia da clínica.</p>
+        <p>O ponto de partida foi a escuta: traduzir a Análise Comportamental e a ACT em forma, sem cair
+        no clichê do cérebro literal nem deixar a lavanda pesar a composição. Cada decisão — o arco que
+        não se fecha, a espiral que se desenrola, a folha que aponta a direção — existe para que a marca
+        diga, antes de qualquer palavra, o que acontece dentro do consultório: abrir espaço para o que
+        se sente e seguir na direção do que importa.</p>
+        <div class="colophon-roles">
+          <span>Direção de arte</span><span>Design de marca</span>
+          <span>Identidade visual</span><span>Desenvolvimento do manual</span>
+        </div>
+        <a class="btn-viccs" href="https://viccsdesign.vercel.app" target="_blank" rel="noopener">Conhecer o portfólio da VICCS Design</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="asset" data-asset="negativa-horizontal-transparente" role="img" aria-label="Logo de Lucineide Oliveira em versão negativa (clara) sobre o fundo azul escuro do rodapé"></div>
+      <p><strong>Lucineide Oliveira</strong> — Psicóloga Comportamental · CRP 03/36692<br>
+      Atendimento presencial e online · @Psi.lucineideoliveira<br>
+      Manual de Identidade Visual v1.0 — dezembro de 2026.</p>
+    </div>
+    <div class="foot-credit">
+      <img src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyBpZD0iQ2FtYWRhXzIiIGRhdGEtbmFtZT0iQ2FtYWRhIDIiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgeG1sbnM6eGxpbms9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGxpbmsiIHZpZXdCb3g9IjAgMCA3MTcuMDkgNzE3LjA5Ij4KICA8ZGVmcz4KICAgIDxzdHlsZT4KICAgICAgLmNscy0xIHsKICAgICAgICBmaWxsOiB1cmwoI0dyYWRpZW50ZV9zZW1fbm9tZV85KTsKICAgICAgfQoKICAgICAgLmNscy0yIHsKICAgICAgICBmaWxsOiAjZmZmOwogICAgICB9CgogICAgICAuY2xzLTMgewogICAgICAgIGZpbGw6ICNhMzJiMmI7CiAgICAgIH0KICAgIDwvc3R5bGU+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9IkdyYWRpZW50ZV9zZW1fbm9tZV85IiBkYXRhLW5hbWU9IkdyYWRpZW50ZSBzZW0gbm9tZSA5IiB4MT0iMTY1LjUyIiB5MT0iMTcyLjcyIiB4Mj0iNjUxLjEyIiB5Mj0iNjQwLjIxIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzMzMyIvPgogICAgICA8c3RvcCBvZmZzZXQ9Ii44NCIgc3RvcC1jb2xvcj0iIzFhMWExYSIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICA8L2RlZnM+CiAgPGcgaWQ9IlZJQ0NTX0Rlc2lnbl9fMjAyN19Mb2dvIiBkYXRhLW5hbWU9IlZJQ0NTX0Rlc2lnbiBfMjAyN19Mb2dvIj4KICAgIDxnPgogICAgICA8cmVjdCBjbGFzcz0iY2xzLTEiIHdpZHRoPSI3MTcuMDkiIGhlaWdodD0iNzE3LjA5IiByeD0iMTA0LjU3IiByeT0iMTA0LjU3Ii8+CiAgICAgIDxnPgogICAgICAgIDxwYXRoIGNsYXNzPSJjbHMtMiIgZD0iTTc0LjUsMTY3Ljc2aDE3MS45MnY2LjIyYy0xLjk1LS43Ny0xMC43MS00LTIwLjQ4LDAtMTAuMDQsNC4xMS0xMy45NSwxMi45LTE1LDE1LjM2LTMuNjYsOC42MS0yLjExLDE2LjM4LTEuNDYsMTkuMDIsMzkuNDYsOTEuMjcsNzguOTIsMTgyLjU1LDExOC4zOCwyNzMuODIsMS4yNyw0LjkzLDIuNTMsOS44NiwzLjgsMTQuNzlsLTMxLjA5LDQ3LjU1LTguMDUsNC4wMkwxNDMuNjMsMjIxLjUzYy0yLjM5LTYuNTMtNy4wNC0xNi40Ny0xNi4wOS0yNS45Ny0zLjg5LTQuMDgtMTIuODEtMTMuMjItMjcuOC0xOC4yOS0xMC41LTMuNTUtMTkuNjgtMy42NS0yNS4yNC0zLjI5di02LjIyWiIvPgogICAgICAgIDxnPgogICAgICAgICAgPHBhdGggY2xhc3M9ImNscy0zIiBkPSJNMzM2LjA0LDQ4OS4zYzcuNzctNTcuNzgsMjEuODEtOTQuMDMsMzMuODYtMTE2Ljk3LDEwLjMtMTkuNiwxNi4wMy0zMi42NywyNy40OS01OC43OSw3LjU1LTE3LjIxLDExLjYxLTI3LjQ1LDE0LjI4LTQxLjAyLDMuNjctMTguNjIsMi45OC0zNC41NSwxLjc2LTQ1LjI5LDUuNjksMTUuMjksMTIuNzQsMzkuNzUsMTIuNzUsNzAuMzYuMDIsMzYtOS43LDYyLjU1LTE0Ljk1LDc2LjUxLTEwLjQ0LDI3Ljc0LTIzLjQ1LDQ2LjQtNDAuNDUsNzAuOC0xMy4yNCwxOS0yNS41OSwzMy45Ni0zNC43NCw0NC40MVoiLz4KICAgICAgICAgIDxwYXRoIGNsYXNzPSJjbHMtMyIgZD0iTTM3Mi4wOSwyNzcuMjJjMi4xNi04LjYzLDQuMTktMjEuNjIsMS45OS0zNy4wNC0xLjEyLTcuODQtMy4xLTIwLjY5LTEyLjA3LTM0LjM5LTkuNC0xNC4zNS0yMS4yNi0yMS41OC0yNS4xMy0yMy43OC0xOC44OS0xMC43Ni0zNy4yOC05Ljg3LTQ0LjM3LTkuMTR2LTUuMTJjMzMuNDcuMjcsNjYuOTQuNTUsMTAwLjQxLjgyLDI4LjkzLjM2LDU3Ljg2LjcyLDg2Ljc5LDEuMDgsMjIuMiwyLjQ3LDM5Ljg4LDguMTksNTIuMDMsMTMuMSwyMS4zMSw4LjYxLDM1LjQ2LDE4LjcyLDM4LjQxLDIwLjg1LDE3Ljg0LDEyLjkzLDI5LjM0LDI2LjYxLDM1LjQ4LDM0Ljc1LDMuNDgsNC42MiwxMS42MywxNS45MywxOS4wMiwzMi4xOSw3LjM1LDE2LjE4LDEwLjM1LDI5LjM0LDEyLjQ0LDM4Ljc4LDUuNzEsMjUuNzUsNS41Niw0Ni4wNSw1LjQ5LDUwLjg1LS40NCwyOC4xMy02LjUxLDQ5LjQxLTkuMTQsNTcuOC04LjY0LDI3LjQ5LTIxLjA5LDQ2LjItMjUuNjEsNTIuNjgtMTMuNDcsMTkuMy0yNy4xNSwzMS4wOC0zMS4wOSwzNC4zOS0zLjcxLDMuMTEtMTYuNTEsMTMuNTgtMzUuODUsMjMuMDUtMy44NCwxLjg4LTIxLjQxLDEwLjMyLTQ3LjE5LDE1LjczLTE0Ljc5LDMuMTEtMjUuNjIsMy44MS00MC45Nyw0Ljc2LTI1LjI4LDEuNTUtMzcuOTYuMzQtNzcuOTEsMC0xNS44OC0uMTMtMjguNzgtLjA3LTM2Ljk0LDBsMjEuMjItMjkuMjZjNi4yNywzLjU0LDE0Ljc2LDcuNzQsMjUuMjQsMTEuMzQsNi40NiwyLjIyLDE5LjQ4LDYuMiwzNi41OCw3LjY4LDcuNjQuNjYsMjAuMTIsMS42NiwzNi4yMS0xLjEsNi45OS0xLjIsMjAuNDMtNC4xLDM1Ljg1LTExLjcxLDUuODMtMi44OCwxOS4xNS05Ljk5LDMyLjkyLTIzLjA1LDE4LjI0LTE3LjMsMjYuOC0zNS4xLDM0LjAyLTUwLjQ4LDMuNzMtNy45NSwxMy42My0zMC4zMiwxOC4yOS02MS40NSw0LjI0LTI4LjMxLDIuMDktNTAuMTMuMzctNjYuNTgtMS42MS0xNS4zNC0zLjk4LTM2LjU3LTEzLjUzLTYyLjU1LTYuODgtMTguNzItMTIuODctMzUuMDEtMjguNTMtNTAuODUtMi43OC0yLjgxLTE0Ljg3LTE0LjcxLTM0LjM4LTIzLjQxLTguMDktMy42MS0xNy4zMy03LjYzLTMwLjM2LTguNDEtNi44My0uNDEtMTguMjctLjE1LTMxLjA5LDQuNzYtMTIuNTcsNC44MS0yMC40MywxMS43OC0yNS42MSwxNi40Ni0xNC40NywxMy4wOC0yMS4zLDI3LjEyLTI1Ljk3LDM2Ljk1LTQuMjcsOC45OS05LjYyLDIyLjcyLTEyLjI1LDQwLjUxLTEuNTgtLjA2LTMuMTUtLjEyLTQuNzMtLjE4WiIvPgogICAgICAgIDwvZz4KICAgICAgPC9nPgogICAgPC9nPgogIDwvZz4KPC9zdmc+" alt="Símbolo da VICCS Design" width="28" height="28">
+      <p>Identidade visual e manual criados por <strong>VICCS Design</strong> — Paulo Vinicios, designer gráfico ·
+      <a href="https://viccsdesign.vercel.app" target="_blank" rel="noopener">viccsdesign.vercel.app</a></p>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+"use strict";
+/* ============ paleta ============ */
+var C = {
+  azul:"#1E354D", verde:"#6B8E78", verdeEsc:"#4F6B5A", ocre:"#C69C6D",
+  coral:"#E28E7B", lavanda:"#B8A9C9", off:"#FAF6EF", preto:"#222222"
+};
+
+/* ============ geometria do símbolo ============ */
+function spiralPath(cx, cy, r0, r1, turns, endDeg){
+  var steps = Math.round(turns*72), d = "";
+  for(var i=0;i<=steps;i++){
+    var t=i/steps, ang=(endDeg - turns*360 + t*turns*360)*Math.PI/180;
+    var r=r0+(r1-r0)*t;
+    var x=(cx+r*Math.cos(ang)).toFixed(1), y=(cy+r*Math.sin(ang)).toFixed(1);
+    d += (i===0?"M":"L")+x+" "+y;
+  }
+  return d;
+}
+var LEAF = "M0 0 C -21 -13 -24 -43 0 -66 C 24 -43 21 -13 0 0 Z";
+var VEIN = "M0 -5 C 1.5 -24 1.5 -44 0 -59";
+function leaf(x,y,rot,scale,fill,vein){
+  return '<g transform="translate('+x+' '+y+') rotate('+rot+') scale('+scale+')">'
+    + '<path d="'+LEAF+'" fill="'+fill+'"/>'
+    + '<path d="'+VEIN+'" fill="none" stroke="'+vein+'" stroke-width="3" stroke-linecap="round" opacity="0.55"/></g>';
+}
+/* símbolo em caixa 240x240; p = paleta de papéis */
+function symbolInner(p, thick){
+  var aw = thick?15:11, sw = thick?10:7.5;
+  return ''
+    + '<path d="M141 82 C152 74 160 74 170 80" fill="none" stroke="'+p.stem+'" stroke-width="6" stroke-linecap="round"/>'
+    + leaf(152,66,10,0.72,p.leaf2,p.vein)
+    + leaf(170,80,40,1.04,p.leaf,p.vein)
+    + '<path d="M183 95 A80 80 0 1 1 122 43" fill="none" stroke="'+p.arc+'" stroke-width="'+aw+'" stroke-linecap="round"/>'
+    + '<path d="'+spiralPath(108,122,3,52,2.25,-50)+'" fill="none" stroke="'+p.spiral+'" stroke-width="'+sw+'" stroke-linecap="round"/>'
+    + '<circle cx="108" cy="122" r="7.5" fill="'+p.dot+'"/>';
+}
+var PAL_COLOR  = {arc:C.azul, spiral:C.ocre, leaf:C.verde, leaf2:C.lavanda, dot:C.coral, stem:C.verde, vein:C.off};
+var PAL_NEG    = {arc:C.off,  spiral:C.ocre, leaf:C.verde, leaf2:C.lavanda, dot:C.coral, stem:C.verde, vein:C.azul};
+function palMono(hex, vein){
+  return {arc:hex, spiral:hex, leaf:hex, leaf2:hex, dot:hex, stem:hex, vein:vein};
+}
+function svgDoc(w,h,inner){
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 '+w+' '+h+'" width="'+w+'" height="'+h+'" role="img">'+inner+'</svg>';
+}
+function symbolSVG(p, thick){ return svgDoc(240,240,symbolInner(p,thick)); }
+
+/* ============ assinaturas com lettering ============ */
+function nameText(x,y,size,fill,anchor){
+  return '<text x="'+x+'" y="'+y+'" text-anchor="'+anchor+'" font-family="Lora, Georgia, serif" font-size="'+size+'" fill="'+fill+'">'
+    + 'Lucineide <tspan font-style="italic">Oliveira</tspan></text>';
+}
+function descriptor(x,y,fill,anchor,size){
+  return '<text x="'+x+'" y="'+y+'" text-anchor="'+anchor+'" font-family="Mulish, Helvetica, Arial, sans-serif" '
+    + 'font-size="'+(size||21)+'" font-weight="700" letter-spacing="6" fill="'+fill+'">PSICÓLOGA COMPORTAMENTAL</text>';
+}
+function logoVertical(p, nameFill, descFill, bg){
+  var inner = (bg?'<rect width="680" height="600" fill="'+bg+'"/>':'')
+    + '<g transform="translate(202 26) scale(1.15)">'+symbolInner(p)+'</g>'
+    + nameText(340,412,63,nameFill,"middle")
+    + '<line x1="252" y1="444" x2="322" y2="444" stroke="'+C.ocre+'" stroke-width="2.5" stroke-linecap="round"/>'
+    + '<circle cx="340" cy="444" r="4.5" fill="'+C.coral+'"/>'
+    + '<line x1="358" y1="444" x2="428" y2="444" stroke="'+C.ocre+'" stroke-width="2.5" stroke-linecap="round"/>'
+    + descriptor(343,492,descFill,"middle");
+  return svgDoc(680,600,inner);
+}
+function logoHorizontal(p, nameFill, descFill, bg){
+  var inner = (bg?'<rect width="940" height="300" fill="'+bg+'"/>':'')
+    + '<g transform="translate(26 24) scale(1.05)">'+symbolInner(p)+'</g>'
+    + nameText(322,142,60,nameFill,"start")
+    + '<line x1="326" y1="172" x2="396" y2="172" stroke="'+C.ocre+'" stroke-width="2.5" stroke-linecap="round"/>'
+    + descriptor(326,214,descFill,"start",20);
+  return svgDoc(940,300,inner);
+}
+function faviconSVG(){
+  var inner = '<rect width="240" height="240" rx="52" fill="'+C.azul+'"/>'
+    + '<g transform="translate(27 29) scale(0.775)">'+symbolInner(PAL_NEG,true)+'</g>';
+  return svgDoc(240,240,inner);
+}
+
+/* ============ elementos de apoio ============ */
+function elLinha(dark){
+  var main = dark?C.off:C.azul, sub = dark?"#CBD8E2":C.verdeEsc;
+  var inner = ''
+    + '<path d="M36 168 C74 66 150 218 128 118 C112 46 202 52 186 140 C174 206 96 204 134 132 C164 76 244 96 228 162 C216 212 152 210 194 142 C226 92 288 118 300 150" fill="none" stroke="'+C.coral+'" stroke-width="7" stroke-linecap="round"/>'
+    + '<path d="M300 150 C348 176 392 128 436 146" fill="none" stroke="'+main+'" stroke-width="7" stroke-linecap="round"/>'
+    + '<path d="'+spiralPath(512,140,3,58,2.25,-50)+'" fill="none" stroke="'+C.ocre+'" stroke-width="7.5" stroke-linecap="round"/>'
+    + '<circle cx="512" cy="140" r="8" fill="'+C.coral+'"/>'
+    + '<path d="M549 96 C564 86 576 86 588 94" fill="none" stroke="'+C.verde+'" stroke-width="6" stroke-linecap="round"/>'
+    + leaf(572,82,10,0.72,C.lavanda,dark?C.azul:C.off)
+    + leaf(590,96,40,1.02,C.verde,dark?C.azul:C.off);
+  return svgDoc(720,280,inner);
+}
+function elEspiral(){
+  return svgDoc(240,240,
+    '<path d="'+spiralPath(120,120,3,86,2.5,-50)+'" fill="none" stroke="'+C.ocre+'" stroke-width="10" stroke-linecap="round"/>'
+    + '<circle cx="120" cy="120" r="10" fill="'+C.coral+'"/>');
+}
+function elRamo(){
+  var inner = '<path d="M120 228 C112 160 116 84 132 22" fill="none" stroke="'+C.verdeEsc+'" stroke-width="6" stroke-linecap="round"/>';
+  var pts = [[118,196,-52,.82],[117,164,48,.88],[118,132,-46,.8],[122,102,44,.74],[127,74,-38,.62],[132,48,30,.52]];
+  pts.forEach(function(q,i){
+    inner += leaf(q[0],q[1],q[2],q[3], i===4?C.lavanda:C.verde, C.off);
+  });
+  return svgDoc(240,240,inner);
+}
+function elAsaFolha(){
+  var inner = ''
+    + leaf(116,196,-38,1.55,C.verde,C.off)
+    + leaf(126,196,38,1.18,C.lavanda,C.off)
+    + '<path d="M121 208 C120 168 120 128 121 92" fill="none" stroke="'+C.azul+'" stroke-width="7" stroke-linecap="round"/>'
+    + '<circle cx="121" cy="80" r="8" fill="'+C.coral+'"/>';
+  return svgDoc(240,240,inner);
+}
+function elArco(){
+  var inner = ''
+    + '<path d="M196 128 A84 84 0 1 1 132 48" fill="none" stroke="'+C.azul+'" stroke-width="12" stroke-linecap="round"/>'
+    + '<circle cx="112" cy="128" r="11" fill="'+C.coral+'"/>'
+    + '<path d="M36 216 C84 202 156 202 204 216" fill="none" stroke="'+C.verde+'" stroke-width="7" stroke-linecap="round"/>'
+    + leaf(188,84,40,0.72,C.verde,C.off);
+  return svgDoc(240,240,inner);
+}
+function elPadrao(dark){
+  var bg = dark?C.azul:C.off;
+  var arcC = dark?"rgba(250,246,239,0.5)":"rgba(30,53,77,0.35)";
+  var inner = '<rect width="720" height="440" fill="'+bg+'"/>';
+  for(var row=0;row<3;row++){
+    for(var col=0;col<5;col++){
+      var x=72+col*144+(row%2?36:-12), y=74+row*146, k=(row*5+col)%4;
+      if(k===0){
+        inner += '<g transform="translate('+x+' '+y+')"><path d="'+spiralPath(0,0,2,34,2.25,-50)+'" fill="none" stroke="'+C.ocre+'" stroke-width="5" stroke-linecap="round" opacity="0.85"/><circle r="5" fill="'+C.coral+'"/></g>';
+      }else if(k===1){
+        inner += leaf(x,y+34,(col%2?34:-30),0.78,C.verde,bg);
+      }else if(k===2){
+        inner += '<g transform="translate('+x+' '+y+')"><path d="M30 12 A34 34 0 1 1 6 -18" fill="none" stroke="'+arcC+'" stroke-width="6" stroke-linecap="round"/><circle r="5.5" fill="'+C.coral+'"/></g>';
+      }else{
+        inner += leaf(x-8,y+30,-24,0.55,C.lavanda,bg) + '<circle cx="'+(x+30)+'" cy="'+(y-16)+'" r="5" fill="'+C.ocre+'"/>';
+      }
+    }
+  }
+  return svgDoc(720,440,inner);
+}
+function construcaoSVG(){
+  var inner = ''
+    + '<circle cx="108" cy="122" r="80" fill="none" stroke="'+C.coral+'" stroke-width="1.6" stroke-dasharray="5 6"/>'
+    + '<circle cx="108" cy="122" r="52" fill="none" stroke="'+C.verde+'" stroke-width="1.6" stroke-dasharray="5 6"/>'
+    + '<line x1="108" y1="14" x2="108" y2="230" stroke="#C9B995" stroke-width="1.4" stroke-dasharray="4 6"/>'
+    + '<line x1="12" y1="122" x2="228" y2="122" stroke="#C9B995" stroke-width="1.4" stroke-dasharray="4 6"/>'
+    + '<line x1="108" y1="122" x2="212" y2="28" stroke="'+C.ocre+'" stroke-width="1.6" stroke-dasharray="4 6"/>'
+    + symbolInner(PAL_COLOR);
+  return svgDoc(240,240,inner);
+}
+
+/* ============ registro de arquivos ============ */
+var ASSETS = {
+  "principal":{title:"Logo principal — vertical", desc:"Assinatura oficial para capas, placa, documentos e peças centradas. Fundo transparente.", file:"lucineide-oliveira-logo-principal", svg:function(){return logoVertical(PAL_COLOR,C.azul,C.verdeEsc,null);}},
+  "horizontal":{title:"Logo horizontal", desc:"Para cabeçalhos, cartão, e-mail e espaços largos. Fundo transparente.", file:"lucineide-oliveira-logo-horizontal", svg:function(){return logoHorizontal(PAL_COLOR,C.azul,C.verdeEsc,null);}},
+  "simbolo":{title:"Símbolo isolado — colorido", desc:"Avatar, selo, marca d'água e detalhes. Fundo transparente.", file:"lucineide-oliveira-simbolo", svg:function(){return symbolSVG(PAL_COLOR);}},
+  "negativa":{title:"Logo negativa — sobre azul", desc:"Versão clara já aplicada sobre o Azul Serenidade, pronta para uso.", file:"lucineide-oliveira-logo-negativa", svg:function(){return logoVertical(PAL_NEG,C.off,"#C9D6C5",C.azul);}, dark:true},
+  "negativa-horizontal":{title:"Logo negativa horizontal", desc:"Versão clara horizontal sobre Azul Serenidade.", file:"lucineide-oliveira-logo-negativa-horizontal", svg:function(){return logoHorizontal(PAL_NEG,C.off,"#C9D6C5",C.azul);}, dark:true},
+  "simbolo-negativo":{title:"Símbolo negativo", desc:"Símbolo claro para fundos escuros (azul/verde). Fundo transparente.", file:"lucineide-oliveira-simbolo-negativo", svg:function(){return symbolSVG(PAL_NEG);}, dark:true},
+  "logo-mono-azul":{title:"Logo monocromática — azul", desc:"Uma cor só: carimbos, gravação, documentos formais.", file:"lucineide-oliveira-logo-mono-azul", svg:function(){return logoHorizontal(palMono(C.azul,C.off),C.azul,C.azul,null);}},
+  "simbolo-mono-azul":{title:"Símbolo monocromático — azul", desc:"Símbolo em uma cor para aplicações técnicas.", file:"lucineide-oliveira-simbolo-mono-azul", svg:function(){return symbolSVG(palMono(C.azul,C.off));}},
+  "logo-mono-preto":{title:"Logo monocromática — preto", desc:"Para fax, cópias e exigências de uma cor neutra.", file:"lucineide-oliveira-logo-mono-preto", svg:function(){return logoHorizontal(palMono(C.preto,"#FFFFFF"),C.preto,C.preto,null);}},
+  "favicon":{title:"Favicon / avatar", desc:"Ícone quadrado de cantos arredondados: navegador, Instagram e WhatsApp.", file:"lucineide-oliveira-favicon-avatar", svg:faviconSVG, fixedPng:512},
+  "elemento-linha":{title:"Elemento — linha que se desenrola", desc:"Emaranhado → espiral → folha. Peças narrativas e capas.", file:"lucineide-oliveira-elemento-linha", svg:function(){return elLinha(false);}},
+  "elemento-linha-negativa":{title:"Elemento — linha negativa", desc:"A mesma linha para fundos em Azul Serenidade.", file:"lucineide-oliveira-elemento-linha-negativa", svg:function(){return elLinha(true);}, dark:true},
+  "elemento-espiral":{title:"Elemento — espiral", desc:"Desfusão e momento presente, isolados.", file:"lucineide-oliveira-elemento-espiral", svg:elEspiral},
+  "elemento-ramo":{title:"Elemento — ramo", desc:"Crescimento orientado por valores; molduras e laterais.", file:"lucineide-oliveira-elemento-ramo", svg:elRamo},
+  "elemento-asa-folha":{title:"Elemento — asa-folha", desc:"A borboleta sugerida: flexibilidade psicológica.", file:"lucineide-oliveira-elemento-asa-folha", svg:elAsaFolha},
+  "elemento-arco":{title:"Elemento — arco e ponto", desc:"Eu-como-contexto e presença; destaques e stories.", file:"lucineide-oliveira-elemento-arco", svg:elArco},
+  "padrao-claro":{title:"Padrão — fundo claro", desc:"Textura oficial para fundos, verso de cartão e papelaria.", file:"lucineide-oliveira-padrao-claro", svg:function(){return elPadrao(false);}},
+  "padrao-azul":{title:"Padrão — fundo azul", desc:"Textura oficial em versão escura.", file:"lucineide-oliveira-padrao-azul", svg:function(){return elPadrao(true);}, dark:true}
+};
+var DISPLAY_ONLY = {
+  "construcao": construcaoSVG,
+  /* assinatura negativa transparente, só para exibição sobre o rodapé azul */
+  "negativa-horizontal-transparente": function(){ return logoHorizontal(PAL_NEG,C.off,"#C9D6C5",null); }
+};
+
+/* ============ downloads ============ */
+var pngWidth = 2048;
+var toastTimer = null;
+function toast(msg){
+  var t=document.getElementById("toast");
+  t.textContent=msg; t.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer=setTimeout(function(){t.classList.remove("show");},3200);
+}
+function saveBlob(blob, name){
+  var url=URL.createObjectURL(blob);
+  var a=document.createElement("a");
+  a.href=url; a.download=name;
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(function(){URL.revokeObjectURL(url);},4000);
+}
+/* incorpora Lora/Mulish no SVG exportado para o lettering não depender da fonte instalada */
+var fontCSSPromise=null;
+function blobToBase64(blob){
+  return new Promise(function(res,rej){
+    var r=new FileReader();
+    r.onload=function(){res(String(r.result).split(",")[1]);};
+    r.onerror=rej; r.readAsDataURL(blob);
+  });
+}
+function embeddedFontCSS(){
+  if(fontCSSPromise) return fontCSSPromise;
+  fontCSSPromise = fetch("https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;1,500&family=Mulish:wght@700&display=swap")
+    .then(function(r){ if(!r.ok) throw new Error("font css"); return r.text(); })
+    .then(function(css){
+      var blocks = css.split("/*").filter(function(b){return b.indexOf("latin */")===0 || b.indexOf("latin-ext */")===0;});
+      var jobs = blocks.map(function(b){
+        var face = b.slice(b.indexOf("@font-face"));
+        var url = (face.match(/url\((https:[^)]+)\)/)||[])[1];
+        if(!url) return Promise.resolve("");
+        return fetch(url).then(function(r){return r.blob();}).then(blobToBase64).then(function(b64){
+          return face.replace(/url\(https:[^)]+\)/, "url(data:font/woff2;base64,"+b64+")");
+        }).catch(function(){return "";});
+      });
+      return Promise.all(jobs).then(function(parts){ return parts.join("\n"); });
+    })
+    .catch(function(){ return ""; });
+  return fontCSSPromise;
+}
+function exportSVGString(id){
+  var raw = ASSETS[id].svg();
+  if(raw.indexOf("<text")===-1) return Promise.resolve(raw);
+  return embeddedFontCSS().then(function(css){
+    if(!css) return raw;
+    return raw.replace(/(<svg[^>]*>)/, "$1<style>"+css+"</style>");
+  });
+}
+function downloadSVG(id){
+  exportSVGString(id).then(function(str){
+    saveBlob(new Blob([str],{type:"image/svg+xml;charset=utf-8"}), ASSETS[id].file+".svg");
+    toast("SVG baixado: "+ASSETS[id].title);
+  });
+}
+function downloadPNG(id){
+  var asset=ASSETS[id];
+  exportSVGString(id).then(function(str){
+    var url=URL.createObjectURL(new Blob([str],{type:"image/svg+xml;charset=utf-8"}));
+    var img=new Image();
+    img.onload=function(){
+      var w = asset.fixedPng || pngWidth;
+      var h = Math.round(w*img.naturalHeight/img.naturalWidth);
+      var canvas=document.createElement("canvas");
+      canvas.width=w; canvas.height=h;
+      canvas.getContext("2d").drawImage(img,0,0,w,h);
+      URL.revokeObjectURL(url);
+      canvas.toBlob(function(blob){
+        if(blob){ saveBlob(blob, asset.file+"-"+w+"px.png"); toast("PNG "+w+" px baixado: "+asset.title); }
+        else toast("Não foi possível gerar o PNG neste navegador.");
+      },"image/png");
+    };
+    img.onerror=function(){ URL.revokeObjectURL(url); toast("Não foi possível gerar o PNG neste navegador."); };
+    img.src=url;
+  });
+}
+var DL_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15 7.5 10.5M4 20h16"/></svg>';
+function dlButtons(id){
+  return '<div class="dl-row">'
+    + '<button type="button" class="dl solid" data-dl-svg="'+id+'">'+DL_ICON+'SVG</button>'
+    + '<button type="button" class="dl" data-dl-png="'+id+'">'+DL_ICON+'PNG</button></div>';
+}
+document.addEventListener("click",function(ev){
+  var s=ev.target.closest("[data-dl-svg]"), p=ev.target.closest("[data-dl-png]");
+  if(s) downloadSVG(s.getAttribute("data-dl-svg"));
+  if(p) downloadPNG(p.getAttribute("data-dl-png"));
+});
+document.getElementById("png-size").addEventListener("click",function(ev){
+  var b=ev.target.closest("button[data-size]"); if(!b) return;
+  pngWidth=parseInt(b.getAttribute("data-size"),10);
+  this.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed", x===b?"true":"false");});
+  toast("PNGs serão gerados com "+pngWidth+" px de largura.");
+});
+
+/* ============ montagem da página ============ */
+function assetHTML(id){ return ASSETS[id] ? ASSETS[id].svg() : DISPLAY_ONLY[id](); }
+document.querySelectorAll("[data-asset]").forEach(function(el){
+  el.innerHTML = assetHTML(el.getAttribute("data-asset"));
+});
+var GLYPHS = {
+  espiral:'<svg viewBox="0 0 48 48" fill="none" stroke="#C69C6D" stroke-width="3.4" stroke-linecap="round"><path d="M24 24 m-15 0 a15 15 0 1 1 15 15 a10 10 0 1 0 -10 -10 a5.5 5.5 0 1 1 5.5 5.5"/></svg>',
+  folha:'<svg viewBox="0 0 48 48"><path d="M24 42 C10 32 8 14 24 5 C40 14 38 32 24 42Z" fill="#6B8E78"/></svg>',
+  arco:'<svg viewBox="0 0 48 48" fill="none" stroke="#1E354D" stroke-width="3.6" stroke-linecap="round"><path d="M38 15 A17 17 0 1 1 27 8"/><circle cx="24" cy="24" r="4" fill="#E28E7B" stroke="none"/></svg>',
+  ponto:'<svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="8" fill="#E28E7B"/></svg>'
+};
+document.querySelectorAll("[data-glyph]").forEach(function(el){ el.innerHTML=GLYPHS[el.getAttribute("data-glyph")]; });
+
+function logoCard(id, wellClass, sizeClass){
+  var a=ASSETS[id];
+  return '<article class="card logo-card"><div class="well '+wellClass+'"><div class="asset '+sizeClass+'">'+a.svg()+'</div></div>'
+    + '<div class="logo-meta"><h3>'+a.title+'</h3><p>'+a.desc+'</p>'+dlButtons(id)+'</div></article>';
+}
+document.getElementById("logo-cards").innerHTML =
+    logoCard("principal","","narrow")
+  + logoCard("horizontal","","wide")
+  + logoCard("simbolo","xadrez","narrow")
+  + logoCard("negativa","azul","narrow")
+  + logoCard("negativa-horizontal","azul","wide")
+  + logoCard("simbolo-negativo","azul","narrow")
+  + logoCard("logo-mono-azul","branco","wide")
+  + logoCard("favicon","","icon");
+
+document.getElementById("element-cards").innerHTML =
+    logoCard("elemento-linha","","wide")
+  + logoCard("elemento-linha-negativa","azul","wide")
+  + logoCard("elemento-espiral","","narrow")
+  + logoCard("elemento-ramo","","narrow")
+  + logoCard("elemento-asa-folha","","narrow")
+  + logoCard("elemento-arco","","narrow")
+  + logoCard("padrao-claro","","wide")
+  + logoCard("padrao-azul","azul","wide");
+
+/* tamanhos mínimos */
+document.getElementById("size-demo").innerHTML = [96,64,32,24].map(function(px){
+  return '<figure><div style="width:'+px+'px;height:'+px+'px;margin:0 auto">'+ASSETS.simbolo.svg()+'</div><figcaption>'+px+' px</figcaption></figure>';
+}).join("");
+
+/* cores */
+var COLORS = [
+  {name:"Azul Serenidade", hex:"#1E354D", rgb:"30 · 53 · 77", cmyk:"61 · 31 · 0 · 70", role:"Base e lettering — confiança, profundidade, o contexto que contém.", pct:"25%"},
+  {name:"Verde Botânico", hex:"#6B8E78", rgb:"107 · 142 · 120", cmyk:"25 · 0 · 15 · 44", role:"Crescimento — valores em ação, repertório que se amplia.", pct:"15%"},
+  {name:"Ocre Dourado", hex:"#C69C6D", rgb:"198 · 156 · 109", cmyk:"0 · 21 · 45 · 22", role:"Mente e luz — a espiral da desfusão, clareza sem frieza.", pct:"7%"},
+  {name:"Coral Acolhedor", hex:"#E28E7B", rgb:"226 · 142 · 123", cmyk:"0 · 37 · 46 · 11", role:"Empatia — o ponto de presença e calor humano.", pct:"5%"},
+  {name:"Lavanda Calma", hex:"#B8A9C9", rgb:"184 · 169 · 201", cmyk:"8 · 16 · 0 · 21", role:"Equilíbrio — somente acento (folha menor e detalhes). Teto de 10%.", pct:"3%"},
+  {name:"Off-white Quente", hex:"#FAF6EF", rgb:"250 · 246 · 239", cmyk:"0 · 2 · 4 · 2", role:"Fundo principal — respiro, papel, acolhimento.", pct:"45%"}
+];
+document.getElementById("color-grid").innerHTML = COLORS.map(function(c){
+  return '<button type="button" class="card swatch" data-copy="'+c.hex+'" aria-label="Copiar HEX de '+c.name+'">'
+    + '<span class="fill" style="background:'+c.hex+';display:block"><span class="pct">'+c.pct+' do uso</span></span>'
+    + '<span class="body" style="display:block"><h3>'+c.name+'</h3><p class="role">'+c.role+'</p>'
+    + '<dl class="codes">'
+    + '<div><dt>HEX</dt><dd>'+c.hex+'</dd></div>'
+    + '<div><dt>RGB</dt><dd>'+c.rgb+'</dd></div>'
+    + '<div><dt>CMYK</dt><dd>'+c.cmyk+'</dd></div>'
+    + '</dl><p class="copy-hint">Toque para copiar o HEX</p></span></button>';
+}).join("");
+document.addEventListener("click",function(ev){
+  var b=ev.target.closest("[data-copy]"); if(!b) return;
+  var hex=b.getAttribute("data-copy");
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(hex).then(function(){toast("HEX copiado: "+hex);},
+      function(){toast("HEX: "+hex);});
+  }else toast("HEX: "+hex);
+});
+
+/* usos incorretos */
+var DONT = [
+  {t:"Não distorça", d:"Nunca estique ou comprima a assinatura.", cls:"fx-stretch", well:"", svg:function(){return ASSETS.simbolo.svg();}},
+  {t:"Não gire", d:"A folha aponta para cima e para a direita — sempre.", cls:"fx-rotate", well:"", svg:function(){return ASSETS.simbolo.svg();}},
+  {t:"Sem sombra nem brilho", d:"Nada de sombras, contornos, gradientes ou efeitos.", cls:"fx-shadow", well:"", svg:function(){return ASSETS.simbolo.svg();}},
+  {t:"Lavanda não domina", d:"Nunca use a lavanda como fundo principal da peça.", cls:"", well:"lavanda-bg", svg:function(){return ASSETS.simbolo.svg();}},
+  {t:"Sem fundo poluído", d:"Sobre foto ou padrão forte, use uma área limpa (off-white ou azul).", cls:"", well:"busy", svg:function(){return ASSETS.simbolo.svg();}},
+  {t:"Sem baixa resolução", d:"Ampliou e pixelou? Volte ao SVG ou gere um PNG maior.", cls:"fx-blur", well:"", svg:function(){return ASSETS.simbolo.svg();}}
+];
+document.getElementById("dont-grid").innerHTML = DONT.map(function(x){
+  return '<article class="card logo-card dont"><div class="well '+x.well+'"><span class="x-badge" aria-hidden="true">×</span>'
+    + '<div class="asset '+x.cls+'">'+x.svg()+'</div></div>'
+    + '<div class="logo-meta"><h3>'+x.t+'</h3><p>'+x.d+'</p></div></article>';
+}).join("");
+
+/* tabela de downloads */
+document.getElementById("dl-table").innerHTML = Object.keys(ASSETS).map(function(id){
+  var a=ASSETS[id];
+  return '<div class="dl-item"><div class="thumb'+(a.dark?" azul":"")+'">'+a.svg()+'</div>'
+    + '<div class="info"><strong>'+a.title+'</strong><span>'+a.file+' · '+a.desc+'</span></div>'
+    + dlButtons(id)+'</div>';
+}).join("");
+</script>
+</body>
+</html>
